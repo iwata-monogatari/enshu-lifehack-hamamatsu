@@ -25,6 +25,7 @@ import re
 from urllib.parse import urlparse
 from html.parser import HTMLParser
 from pathlib import Path
+from guide_photos import with_guide_photo
 from photo_referrals import TOPIC_PHOTOS
 from share_metadata import TOPIC_PREVIEWS, share_metadata
 
@@ -353,7 +354,7 @@ def main():
         out_base = ROOT if verified else STAGING_DIR
         out_path = out_base / rel / "index.html"
         out_path.parent.mkdir(parents=True, exist_ok=True)
-        out_path.write_text(html, encoding="utf-8", newline="\n")
+        out_path.write_text(with_guide_photo(item["href"], html), encoding="utf-8", newline="\n")
         if verified:
             n_published += 1
         else:

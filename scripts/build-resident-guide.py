@@ -4,6 +4,7 @@ No network access: editorial input lives in data/guide-hubs.json and content/*.j
 import json,re,html
 from datetime import date
 from pathlib import Path
+from guide_photos import with_guide_photo
 from photo_referrals import HOME_PHOTOS, VISIT_PHOTOS, photo_links
 from share_metadata import share_metadata
 R=Path(__file__).resolve().parent.parent
@@ -36,7 +37,7 @@ def layout(path,title,description,body,home=False):
 </div></main><!-- PART:footer:START -->{footer}<!-- PART:footer:END -->
 <script defer src="/assets/resident-guide.js"></script><script type="module" src="/assets/search-app.js"></script></body></html>'''
 def write(path,title,desc,body,home=False):
- p=R/path.strip('/')/'index.html';p.parent.mkdir(parents=True,exist_ok=True);p.write_text(layout(path,title,desc,body,home),encoding='utf-8',newline='\n')
+ p=R/path.strip('/')/'index.html';p.parent.mkdir(parents=True,exist_ok=True);p.write_text(with_guide_photo(path, layout(path,title,desc,body,home)),encoding='utf-8',newline='\n')
 def news(archive=False):
  out=[]
  for n in H['news']:
