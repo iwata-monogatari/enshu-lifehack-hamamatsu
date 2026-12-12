@@ -34,7 +34,7 @@ function extractLead(href) {
   const html = fs.readFileSync(filePath, 'utf8');
   const m = html.match(/<p class="lead">([\s\S]*?)<\/p>/);
   if (!m) {
-    console.warn(`[warn] leadが見つかりません（空扱い）: ${href}`);
+    if (href.startsWith('/life/')) console.warn(`[warn] leadが見つかりません（空扱い）: ${href}`);
     return '';
   }
   return stripTags(m[1]).slice(0, LEAD_MAX_CHARS);
@@ -44,6 +44,10 @@ function main() {
   const topicsMaster = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/topics_master.json'), 'utf8'));
   const hubs = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/guide-hubs.json'), 'utf8'));
   topicsMaster.push(...hubs.guides.map(g => ({href:`/guides/${g.slug}/`,title:g.title,icon:g.icon,category:'目的別ガイド',synonyms:[g.description]})));
+  const categories = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/categories.json'), 'utf8'));
+  const terms = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/search-terms.json'), 'utf8'));
+  const labels = new Map(categories.categories.flatMap(c => c.items.map(i => [new URL(i.url, 'https://hamamatsu.enshu-lifehack.com').pathname, i.label])));
+  topicsMaster.push(...terms.extra);
   const searchIndex = topicsMaster
     .map((topic) => {
       const lead = extractLead(topic.href);
@@ -53,7 +57,9 @@ function main() {
         icon: topic.icon,
         title: topic.title,
         category: topic.category,
-        synonyms: topic.synonyms || [],
+        label: labels.get(topic.href) || topic.title,
+        synonyms: [...new Set([...(topic.synonyms || []), ...(terms.aliases[topic.href.slice(6,-1)] || [])])],
+        ...(topic.end ? { end: topic.end } : {}),
         lead,
       };
     })

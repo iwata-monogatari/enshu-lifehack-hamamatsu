@@ -24,20 +24,32 @@
     checks.forEach(c=>c.addEventListener('change',save));
     box.querySelector('.check-reset').addEventListener('click',()=>{checks.forEach(c=>c.checked=false);save();});show();
   }
-  const today = new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
-  for(const card of document.querySelectorAll('[data-end-date]')) {
-    if(today>card.dataset.endDate){card.classList.add('expired');card.querySelector('.news-status').textContent='案内期間終了・記録';}
+  // The static lists reflect the editorial date. Keep them current between builds.
+  function refreshNotices() {
+    const today = new Intl.DateTimeFormat('sv-SE', {timeZone:'Asia/Tokyo', year:'numeric', month:'2-digit', day:'2-digit'}).format(new Date());
+    const archive = document.getElementById('past-notices');
+    for (const card of document.querySelectorAll('[data-end-date]')) {
+      if (today <= card.dataset.endDate || card.closest('#past-notices')) continue;
+      if (archive && card.matches('.news-item')) {
+        card.classList.add('expired');
+        card.querySelector('.news-status').textContent = '案内期間終了・記録';
+        archive.prepend(card);
+      } else {
+        card.hidden = true;
+      }
+    }
+    for (const block of document.querySelectorAll('[data-current-list]')) {
+      block.hidden = !block.querySelector('[data-end-date]:not([hidden])');
+    }
   }
-  const q=document.querySelector('#directory-query'), category=document.querySelector('#directory-category');
-  if(q && category){
-    const rows=[...document.querySelectorAll('.directory-list li')];
-    const normalize=s=>s.normalize('NFKC').toLowerCase();
-    const filter=()=>{const terms=normalize(q.value).trim().split(/\s+/).filter(Boolean);let n=0;
-      rows.forEach(row=>{row.hidden=!!((category.value&&row.dataset.category!==category.value)||!terms.every(t=>normalize(row.dataset.search).includes(t)));if(!row.hidden)n++;});
-      document.querySelector('#directory-count').textContent=`${n}件 / 全${rows.length}件`;
-      document.querySelector('#directory-empty').hidden=n!==0;
+  refreshNotices();
+  window.addEventListener('pageshow',refreshNotices);
+  if (document.querySelector('[data-end-date]')) {
+    const midnight = () => {
+      const jst = Date.now() + 9 * 60 * 60 * 1000;
+      setTimeout(() => { refreshNotices(); midnight(); }, 86400000 - jst % 86400000 + 100);
     };
-    q.addEventListener('input',filter);category.addEventListener('change',filter);
-    document.querySelector('.directory-clear').addEventListener('click',()=>{q.value='';category.value='';filter();q.focus();});filter();
+    midnight();
   }
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) refreshNotices(); });
 })();

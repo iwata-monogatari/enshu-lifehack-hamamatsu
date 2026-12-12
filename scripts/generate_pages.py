@@ -27,7 +27,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from guide_photos import with_guide_photo
 from photo_referrals import TOPIC_PHOTOS
-from share_metadata import TOPIC_PREVIEWS, share_metadata
+from page_extras import finish, family_service
 
 ROOT = Path(__file__).resolve().parent.parent
 LEDGER = ROOT / "data" / "topics_master.json"
@@ -298,17 +298,13 @@ def render_page(item, city, category_items, content_map):
         ])
 
     description = content.get('lead','')[:155] if content else title
-    preview = (
-        '\n' + share_metadata(city['site_url'],item['href'],f'{title} | {site_name}',description)
-        if item['href'] in TOPIC_PREVIEWS else ''
-    )
     html = f"""<!doctype html><html lang="ja"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)} | {esc(site_name)}</title>
 <meta name="description" content="{esc(description)}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="canonical" href="{esc(city['site_url'] + item['href'])}">{preview}
-<link rel="stylesheet" href="/assets/resident-guide.css?v=20261118">
+<link rel="canonical" href="{esc(city['site_url'] + item['href'])}">
+<link rel="stylesheet" href="/assets/resident-guide.css?v=20261212">
 <!-- PART:head-css:START --><link rel="stylesheet" href="/assets/site.css?v=20260702"><!-- PART:head-css:END --></head><body>
 <!-- PART:header:START --><header class="site"><div class="wrap"><a class="logo" href="/">{esc(site_name)}</a></div></header><!-- PART:header:END -->
 <!-- PART:disclaimer:START --><div class="disclaimer"><div class="wrap">{esc(site_name)}は{esc(city_name)}公式サイトではありません。最新・正確な情報は必ず公式ページで確認してください。</div></div><!-- PART:disclaimer:END -->
@@ -321,7 +317,7 @@ def render_page(item, city, category_items, content_map):
 {rich_html}
 <h2 class="sec">窓口・出典・確認先</h2><div class="official">{facts_html(item.get('facts'))}{sources_html(item.get('sources_hamamatsu'), city_name)}</div>
 {TOPIC_PHOTOS.get(item['href'], '')}<h2 class="sec">あわせて確認したい{esc(category)}のリンク</h2><div class="official">{related_links_html(item, category_items)}</div>
-{'' if category == 'もしもの時' or any(s in item['href'] for s in ['holiday-night-emergency-care', 'night-holiday-medical']) else cv_block_html(city)}
+{family_service(item['href']) or ('' if category == 'もしもの時' or any(s in item['href'] for s in ['holiday-night-emergency-care', 'night-holiday-medical']) else cv_block_html(city))}
 <section class="feedback-box" id="feedback"><h2 class="sec" style="margin-top:0">情報の誤りに気付いたとき</h2><p><a href="/about/">運営者・編集方針と連絡方法</a>をご覧ください。行政の申請・相談は各公式窓口へ直接お問い合わせください。</p></section>
 <p class="verified">基礎情報の確認日：{esc(verified_date)}{' ／ 変更・補足の確認日：' + esc(content['update']['checked']) if content and content.get('update') else ''}。確認日は記載した範囲のものです。公式ページの受付状況も確認してください。</p>
 <nav class="guide-nav" aria-label="次に調べる"><a href="/guides/">目的別ガイド</a><a href="/updates/">確認した最新情報</a><a href="/about/">運営者・編集方針</a><a href="/#search">サイト内検索</a></nav>
@@ -354,7 +350,7 @@ def main():
         out_base = ROOT if verified else STAGING_DIR
         out_path = out_base / rel / "index.html"
         out_path.parent.mkdir(parents=True, exist_ok=True)
-        out_path.write_text(with_guide_photo(item["href"], html), encoding="utf-8", newline="\n")
+        out_path.write_text(finish(item["href"], with_guide_photo(item["href"], html)), encoding="utf-8", newline="\n")
         if verified:
             n_published += 1
         else:

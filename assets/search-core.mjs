@@ -1,72 +1,75 @@
-// 磐田ライフハック 検索スコアリング（構造化キーワード方式）
-// title/synonyms/category/lead のみを対象にし、本文全文は評価しない。
-// ブラウザ（search-app.js）と Node（scripts/test-search.mjs）の双方から同一ロジックを import する。
-
-const WEIGHTS = { title: 3.0, synonyms: 2.5, category: 1.5, lead: 0.5 };
-const SHORT_QUERY_MAX = 4;
-
+// 端末内の検索と分野別一覧で共用する。検索語は外部へ送信しない。
 export function normalizeQuery(text) {
-  return (text || '')
-    .toLowerCase()
-    .replace(/\s+/g, '')
-    .replace(/[・、，,／/]/g, '');
+  return String(text ?? '').normalize('NFKC').toLowerCase()
+    .replace(/[ァ-ヶ]/g, c => String.fromCharCode(c.charCodeAt(0) - 96))
+    .replace(/こども|子供/g, '子ども').replace(/空家/g, '空き家')
+    .replace(/申し?込み?/g, '申込').replace(/引っ?越し?/g, '引越')
+    .replace(/[\s、,・／/。？?！!]+/gu, '');
 }
 
-function fieldMatchScore(fieldText, compactQuery, weight, allowNgram) {
-  const norm = normalizeQuery(fieldText);
-  if (!norm || !compactQuery) return 0;
-  if (norm === compactQuery) return weight * 4;
-  if (norm.includes(compactQuery)) return weight * 2;
-  if (!allowNgram) return 0;
+export function queryTerms(raw) {
+  const parts = String(raw ?? '').slice(0, 100).normalize('NFKC')
+    .split(/[\s、,・/]+/u).map(normalizeQuery).filter(Boolean);
+  const specific = parts.filter(term => !['浜松市', '浜松'].includes(term));
+  return [...new Set(specific.length ? specific : parts)].slice(0, 10);
+}
 
-  // 部分一致（N-gram）は誤爆を避けるため大幅に減衰させたフォールバック
-  const maxSize = Math.min(4, compactQuery.length);
+function fields(item) {
+  return [
+    [item.label, 6], [item.title, 5], ...(item.synonyms || []).map(s => [s, 6]),
+    [item.category, 2], [item.lead, 1]
+  ].filter(([text]) => text).map(([text, weight]) => [normalizeQuery(text), weight]);
+}
+
+function bestMatch(list, term) {
   let best = 0;
-  for (let size = maxSize; size >= 2; size--) {
-    for (let i = 0; i <= compactQuery.length - size; i++) {
-      const part = compactQuery.slice(i, i + size);
-      if (norm.includes(part)) {
-        best = Math.max(best, size);
+  for (const [value, weight] of list) {
+    if (value === term) best = Math.max(best, weight * 4);
+    else if (value.includes(term)) best = Math.max(best, weight * 2);
+  }
+  return best;
+}
+
+// Prefer coverage across distinct terms. A generic word such as 申込 alone
+// must not outrank a guide that also matches 学童.
+function rank(item, terms) {
+  if (!terms.length) return 0;
+  const list = fields(item);
+  const compact = terms.join('');
+  const full = bestMatch(list, compact);
+  const scores = terms.map(t => bestMatch(list, t));
+  if (full || scores.every(Boolean)) {
+    return 100 + full * 2 + scores.reduce((a,b) => a + b, 0);
+  }
+  if (terms.length > 1 || compact.length < 4) return 0;
+  // Last resort for a single natural-language phrase. Ignore two-character
+  // coincidences in long queries and do not match fragments of numbers.
+  if (/[0-9]/.test(compact)) return 0;
+  for (let size = Math.min(8, compact.length - 1); size >= 3; size--) {
+    let best = 0;
+    for (let i = 0; i <= compact.length - size; i++) {
+      const piece = compact.slice(i, i + size);
+      if (!['浜松市','したい','すると','申込み','について','できます'].includes(piece)) {
+        best = Math.max(best, bestMatch(list, piece));
       }
     }
-    if (best) break;
+    if (best) return size * 8 + best;
   }
-  return best ? weight * 0.3 * best : 0;
+  return 0;
 }
 
-/**
- * @param {{title:string, category:string, synonyms:string[], lead:string}} item
- * @param {string} rawQuery
- */
 export function scoreItem(item, rawQuery) {
-  const compact = normalizeQuery(rawQuery);
-  if (!compact) return 0;
-  const isShort = compact.length <= SHORT_QUERY_MAX;
-
-  let synonymScore = 0;
-  for (const syn of item.synonyms || []) {
-    synonymScore = Math.max(synonymScore, fieldMatchScore(syn, compact, WEIGHTS.synonyms, true));
-  }
-  const titleScore = fieldMatchScore(item.title, compact, WEIGHTS.title, true);
-  const categoryScore = fieldMatchScore(item.category, compact, WEIGHTS.category, isShort ? false : true);
-  // 短語入力時は synonyms/title の完全一致・前方一致を最優先し、lead 由来の弱いN-gram一致は使わない
-  const leadScore = fieldMatchScore(item.lead, compact, WEIGHTS.lead, !isShort);
-
-  return synonymScore + titleScore + categoryScore + leadScore;
+  return rank(item, queryTerms(rawQuery));
 }
 
-/**
- * @param {Array} items search-index.json の配列
- * @param {string} rawQuery
- * @param {{limit?: number, threshold?: number}} opts
- */
 export function searchTopics(items, rawQuery, opts = {}) {
-  const limit = opts.limit ?? 8;
-  const threshold = opts.threshold ?? 1.0;
-  return items
-    .map((item) => ({ item, score: scoreItem(item, rawQuery) }))
-    .filter((r) => r.score >= threshold)
-    .sort((a, b) => b.score - a.score)
-    .slice(0, limit)
-    .map((r) => ({ ...r.item, score: r.score }));
+  const terms = queryTerms(rawQuery);
+  if (!terms.length) return [];
+  const ranked = items.filter(i => !i.end || !opts.today || i.end >= opts.today)
+    .map(item => ({item, score:rank(item, terms)}))
+    .filter(r => r.score >= (opts.threshold ?? 1))
+    .sort((a,b) => b.score - a.score);
+  const strong = ranked[0]?.score >= 100;
+  return ranked.filter(r => !strong || r.score >= 100)
+    .slice(0, opts.limit ?? 8).map(({item, score}) => ({...item,score}));
 }

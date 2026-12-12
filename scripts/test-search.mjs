@@ -18,7 +18,7 @@ function main() {
   for (const testCase of cases) {
     const results = searchTopics(items, testCase.query, { limit: TOP_N });
     const hrefs = results.map((r) => r.href);
-    const ok = hrefs.some((h) => testCase.expectedHrefIncludesAny.includes(h));
+    const ok = hrefs.slice(0, testCase.first ? 1 : TOP_N).some((h) => testCase.expectedHrefIncludesAny.includes(h));
     const status = ok ? 'PASS' : 'FAIL';
     if (!ok) failCount++;
     console.log(`[${status}] "${testCase.query}" -> top${TOP_N}: ${hrefs.join(', ') || '(該当なし)'}`);

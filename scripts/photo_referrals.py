@@ -155,3 +155,10 @@ TOPIC_PHOTOS = {
         ('commons-6736809',),
     ),
 }
+
+# Preserve the library map reference when rebuilding archival links.
+_library = '/life/play-out/visit-library/'
+TOPIC_PHOTOS[_library] = TOPIC_PHOTOS[_library].replace('</h2>', '''</h2>\n<h3>昔の浜松の住所や商店を住宅地図で探す</h3>
+<p>中央図書館の調査支援室では、市内の住宅地図や地形図を閲覧できます。昔の商店を探す場合は、店名だけでなく、覚えている町名・交差点・おおよその年代を控えておくと、調べたい範囲を伝えやすくなります。希望する年代の地図の所蔵は来館前に確認してください。</p>
+<p><a href="https://www.lib-city-hamamatsu.jp/faq/research.html">浜松市立図書館で閲覧できる地図を確認する</a></p>
+''', 1)

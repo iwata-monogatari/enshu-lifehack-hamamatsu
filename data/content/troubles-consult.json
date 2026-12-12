@@ -21,10 +21,22 @@
       }
     ],
     "action_grid": [
-      { "label": "浜松市公式サイトを見る", "href": "https://www.city.hamamatsu.shizuoka.jp/" },
-      { "label": "各種相談窓口一覧を見る（浜松市公式）", "href": "https://www.city.hamamatsu.shizuoka.jp/jose/together/soudanmadoguchi.html" },
-      { "label": "空き家相談を見る", "href": "/life/troubles-consult/vacant-house-consultation/" },
-      { "label": "農地の相談を見る", "href": "/life/troubles-consult/farmland/" }
+      {
+        "label": "浜松市公式サイトを見る",
+        "href": "https://www.city.hamamatsu.shizuoka.jp/"
+      },
+      {
+        "label": "各種相談窓口一覧を見る（浜松市公式）",
+        "href": "https://www.city.hamamatsu.shizuoka.jp/jose/together/soudanmadoguchi.html"
+      },
+      {
+        "label": "空き家相談を見る",
+        "href": "/life/troubles-consult/vacant-house-consultation/"
+      },
+      {
+        "label": "農地の相談を見る",
+        "href": "/life/troubles-consult/farmland/"
+      }
     ]
   },
   {
@@ -86,7 +98,11 @@
           "分からないことは動物愛護教育センターに電話で相談"
         ],
         "actions": [
-          { "label": "動物愛護教育センターの案内を見る", "href": "https://www.hama-aikyou.jp/information/kainushi/", "source": "浜松市公式サイト" }
+          {
+            "label": "動物愛護教育センターの案内を見る",
+            "href": "https://www.hama-aikyou.jp/information/kainushi/",
+            "source": "浜松市公式サイト"
+          }
         ]
       },
       {
@@ -99,7 +115,11 @@
           "地域猫活動の負担金制度も選択肢のひとつ"
         ],
         "actions": [
-          { "label": "動物愛護教育センターに相談する", "href": "https://www.hama-aikyou.jp/information/kainushi/", "source": "浜松市公式サイト" }
+          {
+            "label": "動物愛護教育センターに相談する",
+            "href": "https://www.hama-aikyou.jp/information/kainushi/",
+            "source": "浜松市公式サイト"
+          }
         ]
       },
       {
@@ -112,7 +132,11 @@
           "緊急性が高い場合は電話で直接連絡"
         ],
         "actions": [
-          { "label": "路上死亡動物回収申込を見る", "href": "https://www.city.hamamatsu.shizuoka.jp/ippai/gomi/dashikata/rojyousiboudoubutsu.html", "source": "浜松市公式サイト" }
+          {
+            "label": "路上死亡動物回収申込を見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/ippai/gomi/dashikata/rojyousiboudoubutsu.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       },
       {
@@ -125,19 +149,38 @@
           "詳細は防災担当や動物愛護教育センターに確認"
         ],
         "actions": [
-          { "label": "ペットの同行避難について見る", "href": "https://www.city.hamamatsu.shizuoka.jp/kiki/petdokohinan.html", "source": "浜松市公式サイト" }
+          {
+            "label": "ペットの同行避難について見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/kiki/petdokohinan.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       }
     ],
     "steps": {
-      "today": ["困りごとの内容(飼育・トラブル・死亡動物など)を整理する"],
-      "this_week": ["浜松市動物愛護教育センター(053-487-1616)に電話で相談する"],
-      "outside": ["緊急性が高い場合はLINEや専用通報システムを使う"]
+      "today": [
+        "困りごとの内容(飼育・トラブル・死亡動物など)を整理する"
+      ],
+      "this_week": [
+        "浜松市動物愛護教育センター(053-487-1616)に電話で相談する"
+      ],
+      "outside": [
+        "緊急性が高い場合はLINEや専用通報システムを使う"
+      ]
     },
     "action_grid": [
-      { "label": "動物愛護教育センターの案内を見る（浜松市公式）", "href": "https://www.hama-aikyou.jp/information/kainushi/" },
-      { "label": "ペット・動物の総合案内を見る（浜松市公式）", "href": "https://www.city.hamamatsu.shizuoka.jp/kurashi-tetsuzuki/pet/index.html" },
-      { "label": "路上死亡動物の回収を見る（浜松市公式）", "href": "https://www.city.hamamatsu.shizuoka.jp/ippai/gomi/dashikata/rojyousiboudoubutsu.html" }
+      {
+        "label": "動物愛護教育センターの案内を見る（浜松市公式）",
+        "href": "https://www.hama-aikyou.jp/information/kainushi/"
+      },
+      {
+        "label": "ペット・動物の総合案内を見る（浜松市公式）",
+        "href": "https://www.city.hamamatsu.shizuoka.jp/kurashi-tetsuzuki/pet/index.html"
+      },
+      {
+        "label": "路上死亡動物の回収を見る（浜松市公式）",
+        "href": "https://www.city.hamamatsu.shizuoka.jp/ippai/gomi/dashikata/rojyousiboudoubutsu.html"
+      }
     ]
   },
   {
@@ -199,7 +242,11 @@
           "分割納付の相談も可能な場合がある"
         ],
         "actions": [
-          { "label": "市税の猶予制度を見る", "href": "https://www.city.hamamatsu.shizuoka.jp/noze/sizeiyuuyo.html", "source": "浜松市公式サイト" }
+          {
+            "label": "市税の猶予制度を見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/noze/sizeiyuuyo.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       },
       {
@@ -212,7 +259,11 @@
           "外国語対応の催告書もある"
         ],
         "actions": [
-          { "label": "納付が遅れるとどうなるかを見る", "href": "https://www.city.hamamatsu.shizuoka.jp/kurashi-tetsuzuki/zekin/zei/noze/okure/index.html", "source": "浜松市公式サイト" }
+          {
+            "label": "納付が遅れるとどうなるかを見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/kurashi-tetsuzuki/zekin/zei/noze/okure/index.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       },
       {
@@ -225,7 +276,11 @@
           "夜間・土日祝の対応日もある"
         ],
         "actions": [
-          { "label": "浜松市納税センターを見る", "href": "https://www.city.hamamatsu.shizuoka.jp/noze/nouzeicenter.html", "source": "浜松市公式サイト" }
+          {
+            "label": "浜松市納税センターを見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/noze/nouzeicenter.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       },
       {
@@ -238,19 +293,38 @@
           "専門的な事情がある場合は早めに申し出る"
         ],
         "actions": [
-          { "label": "特別滞納対策室を見る", "href": "https://www.city.hamamatsu.shizuoka.jp/noze/taisaku.html", "source": "浜松市公式サイト" }
+          {
+            "label": "特別滞納対策室を見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/noze/taisaku.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       }
     ],
     "steps": {
-      "today": ["催告書や納付書など手元の書類を確認する"],
-      "this_week": ["収納対策課(053-457-2251)または納税センター(053-478-7200)に相談する"],
-      "outside": ["猶予制度の対象になるか、必要書類を確認する"]
+      "today": [
+        "催告書や納付書など手元の書類を確認する"
+      ],
+      "this_week": [
+        "収納対策課(053-457-2251)または納税センター(053-478-7200)に相談する"
+      ],
+      "outside": [
+        "猶予制度の対象になるか、必要書類を確認する"
+      ]
     },
     "action_grid": [
-      { "label": "市税の猶予制度を見る（浜松市公式）", "href": "https://www.city.hamamatsu.shizuoka.jp/noze/sizeiyuuyo.html" },
-      { "label": "浜松市納税センターを見る（浜松市公式）", "href": "https://www.city.hamamatsu.shizuoka.jp/noze/nouzeicenter.html" },
-      { "label": "特別滞納対策室を見る（浜松市公式）", "href": "https://www.city.hamamatsu.shizuoka.jp/noze/taisaku.html" }
+      {
+        "label": "市税の猶予制度を見る（浜松市公式）",
+        "href": "https://www.city.hamamatsu.shizuoka.jp/noze/sizeiyuuyo.html"
+      },
+      {
+        "label": "浜松市納税センターを見る（浜松市公式）",
+        "href": "https://www.city.hamamatsu.shizuoka.jp/noze/nouzeicenter.html"
+      },
+      {
+        "label": "特別滞納対策室を見る（浜松市公式）",
+        "href": "https://www.city.hamamatsu.shizuoka.jp/noze/taisaku.html"
+      }
     ]
   },
   {
@@ -479,7 +553,11 @@
           "電話でも面談でも相談できる"
         ],
         "actions": [
-          { "label": "浜松市児童相談所を見る", "href": "https://www.city.hamamatsu.shizuoka.jp/jidosodan/soudan/jiso/index.html", "source": "浜松市公式サイト" }
+          {
+            "label": "浜松市児童相談所を見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/jidosodan/soudan/jiso/index.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       },
       {
@@ -492,7 +570,11 @@
           "早期発見・早期対応が子どもを守る"
         ],
         "actions": [
-          { "label": "ストップ！児童虐待を見る", "href": "https://www.city.hamamatsu.shizuoka.jp/kosodate/gyakutai/index.html", "source": "浜松市公式サイト" }
+          {
+            "label": "ストップ！児童虐待を見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/kosodate/gyakutai/index.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       },
       {
@@ -505,7 +587,11 @@
           "学校と連携しながら進められる"
         ],
         "actions": [
-          { "label": "教育委員会の相談窓口を見る", "href": "https://www.city.hamamatsu.shizuoka.jp/kyoiku/kyoiku/sodan/index.html", "source": "浜松市公式サイト" }
+          {
+            "label": "教育委員会の相談窓口を見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/kyoiku/kyoiku/sodan/index.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       },
       {
@@ -518,19 +604,38 @@
           "国のヤングケアラー相談窓口も利用できる"
         ],
         "actions": [
-          { "label": "相談窓口・支援サービス一覧を見る", "href": "https://www.city.hamamatsu.shizuoka.jp/kosodate/20210916.html", "source": "浜松市公式サイト" }
+          {
+            "label": "相談窓口・支援サービス一覧を見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/kosodate/20210916.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       }
     ],
     "steps": {
-      "today": ["困りごとの内容を簡単にメモする"],
-      "this_week": ["お住まいの地域のこども家庭センターまたは児童相談所(053-457-2703)に相談する"],
-      "outside": ["緊急性が高い場合は189(いちはやく)に電話する"]
+      "today": [
+        "困りごとの内容を簡単にメモする"
+      ],
+      "this_week": [
+        "お住まいの地域のこども家庭センターまたは児童相談所(053-457-2703)に相談する"
+      ],
+      "outside": [
+        "緊急性が高い場合は189(いちはやく)に電話する"
+      ]
     },
     "action_grid": [
-      { "label": "浜松市児童相談所を見る（浜松市公式）", "href": "https://www.city.hamamatsu.shizuoka.jp/jidosodan/soudan/jiso/index.html" },
-      { "label": "ストップ！児童虐待を見る（浜松市公式）", "href": "https://www.city.hamamatsu.shizuoka.jp/kosodate/gyakutai/index.html" },
-      { "label": "相談窓口・支援サービス一覧を見る（浜松市公式）", "href": "https://www.city.hamamatsu.shizuoka.jp/kosodate/20210916.html" }
+      {
+        "label": "浜松市児童相談所を見る（浜松市公式）",
+        "href": "https://www.city.hamamatsu.shizuoka.jp/jidosodan/soudan/jiso/index.html"
+      },
+      {
+        "label": "ストップ！児童虐待を見る（浜松市公式）",
+        "href": "https://www.city.hamamatsu.shizuoka.jp/kosodate/gyakutai/index.html"
+      },
+      {
+        "label": "相談窓口・支援サービス一覧を見る（浜松市公式）",
+        "href": "https://www.city.hamamatsu.shizuoka.jp/kosodate/20210916.html"
+      }
     ]
   },
   {
@@ -592,7 +697,11 @@
           "早めにくらしのセンターへ相談する"
         ],
         "actions": [
-          { "label": "市民相談・消費生活相談を見る", "href": "https://www.city.hamamatsu.shizuoka.jp/kurashi/shiminnsoudann.html", "source": "浜松市公式サイト" }
+          {
+            "label": "市民相談・消費生活相談を見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/kurashi/shiminnsoudann.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       },
       {
@@ -605,7 +714,11 @@
           "家族や周囲にも早めに共有する"
         ],
         "actions": [
-          { "label": "特殊詐欺対策を見る", "href": "https://www.npa.go.jp/bureau/safetylife/sos47/", "source": "警察庁" }
+          {
+            "label": "特殊詐欺対策を見る",
+            "href": "https://www.npa.go.jp/bureau/safetylife/sos47/",
+            "source": "警察庁"
+          }
         ]
       },
       {
@@ -618,7 +731,11 @@
           "緊急性が高い場合は警察にも連絡する"
         ],
         "actions": [
-          { "label": "消費者ホットライン188の案内を見る", "href": "https://www.caa.go.jp/policies/policy/local_cooperation/local_consumer_administration/hotline/", "source": "消費者庁" }
+          {
+            "label": "消費者ホットライン188の案内を見る",
+            "href": "https://www.caa.go.jp/policies/policy/local_cooperation/local_consumer_administration/hotline/",
+            "source": "消費者庁"
+          }
         ]
       },
       {
@@ -631,19 +748,38 @@
           "不安な場合は先に相談してから手続きする"
         ],
         "actions": [
-          { "label": "クーリング・オフの説明を見る", "href": "https://www.kokusen.go.jp/soudan_now/data/coolingoff.html", "source": "国民生活センター" }
+          {
+            "label": "クーリング・オフの説明を見る",
+            "href": "https://www.kokusen.go.jp/soudan_now/data/coolingoff.html",
+            "source": "国民生活センター"
+          }
         ]
       }
     ],
     "steps": {
-      "today": ["契約書やメールなど関連する書類を手元に集める"],
-      "this_week": ["くらしのセンター(053-457-2205)または消費者ホットライン188に相談する"],
-      "outside": ["特殊詐欺が疑われる場合は警察にも相談する"]
+      "today": [
+        "契約書やメールなど関連する書類を手元に集める"
+      ],
+      "this_week": [
+        "くらしのセンター(053-457-2205)または消費者ホットライン188に相談する"
+      ],
+      "outside": [
+        "特殊詐欺が疑われる場合は警察にも相談する"
+      ]
     },
     "action_grid": [
-      { "label": "市民相談・消費生活相談を見る（浜松市公式）", "href": "https://www.city.hamamatsu.shizuoka.jp/kurashi/shiminnsoudann.html" },
-      { "label": "消費者ホットライン188の案内を見る（消費者庁）", "href": "https://www.caa.go.jp/policies/policy/local_cooperation/local_consumer_administration/hotline/" },
-      { "label": "全国の消費生活センター等を見る（国民生活センター）", "href": "https://www.kokusen.go.jp/map/" }
+      {
+        "label": "市民相談・消費生活相談を見る（浜松市公式）",
+        "href": "https://www.city.hamamatsu.shizuoka.jp/kurashi/shiminnsoudann.html"
+      },
+      {
+        "label": "消費者ホットライン188の案内を見る（消費者庁）",
+        "href": "https://www.caa.go.jp/policies/policy/local_cooperation/local_consumer_administration/hotline/"
+      },
+      {
+        "label": "全国の消費生活センター等を見る（国民生活センター）",
+        "href": "https://www.kokusen.go.jp/map/"
+      }
     ]
   },
   {
@@ -696,7 +832,11 @@
           "サービス利用計画の作成にもつながる"
         ],
         "actions": [
-          { "label": "障がい者相談支援センター一覧を見る", "href": "https://www.city.hamamatsu.shizuoka.jp/syoghuku/welfare/obstacle/kyougikai/itiran_17.html", "source": "浜松市公式サイト" }
+          {
+            "label": "障がい者相談支援センター一覧を見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/syoghuku/welfare/obstacle/kyougikai/itiran_17.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       },
       {
@@ -709,7 +849,11 @@
           "手帳の有無にかかわらず相談は可能"
         ],
         "actions": [
-          { "label": "障害福祉サービス等事業所一覧を見る", "href": "https://www.city.hamamatsu.shizuoka.jp/syoghuku/welfare/obstacle/kyougikai/itiran.html", "source": "浜松市公式サイト" }
+          {
+            "label": "障害福祉サービス等事業所一覧を見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/syoghuku/welfare/obstacle/kyougikai/itiran.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       },
       {
@@ -722,7 +866,11 @@
           "本人以外の家族からの相談も可能"
         ],
         "actions": [
-          { "label": "こころの健康相談を見る", "href": "https://www.city.hamamatsu.shizuoka.jp/syoghuku/welfare/obstacle/seishin/kokoro.html", "source": "浜松市公式サイト" }
+          {
+            "label": "こころの健康相談を見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/syoghuku/welfare/obstacle/seishin/kokoro.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       },
       {
@@ -735,19 +883,38 @@
           "地域の相談支援センターからもつなげる"
         ],
         "actions": [
-          { "label": "障がい者就労支援機関お問い合わせ先を見る", "href": "https://www.city.hamamatsu.shizuoka.jp/syoghuku/welfare/obstacle/syurousien/otoiawas.html", "source": "浜松市公式サイト" }
+          {
+            "label": "障がい者就労支援機関お問い合わせ先を見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/syoghuku/welfare/obstacle/syurousien/otoiawas.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       }
     ],
     "steps": {
-      "today": ["困りごとの内容と、お住まいの地域を確認する"],
-      "this_week": ["地域の障がい者相談支援センターに電話で相談する"],
-      "outside": ["必要に応じてサービス利用計画の作成に進む"]
+      "today": [
+        "困りごとの内容と、お住まいの地域を確認する"
+      ],
+      "this_week": [
+        "地域の障がい者相談支援センターに電話で相談する"
+      ],
+      "outside": [
+        "必要に応じてサービス利用計画の作成に進む"
+      ]
     },
     "action_grid": [
-      { "label": "障がい者相談支援センター一覧を見る（浜松市公式）", "href": "https://www.city.hamamatsu.shizuoka.jp/syoghuku/welfare/obstacle/kyougikai/itiran_17.html" },
-      { "label": "こころの健康相談を見る（浜松市公式）", "href": "https://www.city.hamamatsu.shizuoka.jp/syoghuku/welfare/obstacle/seishin/kokoro.html" },
-      { "label": "障がい者就労支援機関を見る（浜松市公式）", "href": "https://www.city.hamamatsu.shizuoka.jp/syoghuku/welfare/obstacle/syurousien/otoiawas.html" }
+      {
+        "label": "障がい者相談支援センター一覧を見る（浜松市公式）",
+        "href": "https://www.city.hamamatsu.shizuoka.jp/syoghuku/welfare/obstacle/kyougikai/itiran_17.html"
+      },
+      {
+        "label": "こころの健康相談を見る（浜松市公式）",
+        "href": "https://www.city.hamamatsu.shizuoka.jp/syoghuku/welfare/obstacle/seishin/kokoro.html"
+      },
+      {
+        "label": "障がい者就労支援機関を見る（浜松市公式）",
+        "href": "https://www.city.hamamatsu.shizuoka.jp/syoghuku/welfare/obstacle/syurousien/otoiawas.html"
+      }
     ]
   },
   {
@@ -777,10 +944,22 @@
       }
     ],
     "action_grid": [
-      { "label": "「農地」について（農業委員会）を見る（浜松市公式）", "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/shinko/agri/farmland/nouchi.html" },
-      { "label": "農地の相続の届出を見る（浜松市公式）", "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/shinko/agri/farmland/nouchisouzoku.html" },
-      { "label": "農地転用の手続きを見る（浜松市公式）", "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/shinko/agri/farmland/nouten.html" },
-      { "label": "農地を買いたい・借りたいを見る（浜松市公式）", "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/shinko/agri/farmland/nouchisyutoku.html" }
+      {
+        "label": "「農地」について（農業委員会）を見る（浜松市公式）",
+        "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/shinko/agri/farmland/nouchi.html"
+      },
+      {
+        "label": "農地の相続の届出を見る（浜松市公式）",
+        "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/shinko/agri/farmland/nouchisouzoku.html"
+      },
+      {
+        "label": "農地転用の手続きを見る（浜松市公式）",
+        "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/shinko/agri/farmland/nouten.html"
+      },
+      {
+        "label": "農地を買いたい・借りたいを見る（浜松市公式）",
+        "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/shinko/agri/farmland/nouchisyutoku.html"
+      }
     ]
   },
   {
@@ -865,7 +1044,11 @@
           "地域ごとの農地利用グループに問い合わせる"
         ],
         "actions": [
-          { "label": "農地区分の照会について見る", "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/nouchikubun.html", "source": "浜松市公式サイト" }
+          {
+            "label": "農地区分の照会について見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/nouchikubun.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       },
       {
@@ -878,7 +1061,11 @@
           "許可は不要だが届出は必須"
         ],
         "actions": [
-          { "label": "農地転用（届出・許可申請）を見る", "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/shinko/agri/farmland/nouten.html", "source": "浜松市公式サイト" }
+          {
+            "label": "農地転用（届出・許可申請）を見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/shinko/agri/farmland/nouten.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       },
       {
@@ -891,7 +1078,11 @@
           "農振除外が必要な場合は先に済ませる"
         ],
         "actions": [
-          { "label": "農地を住宅や事業用地として利用したいを見る", "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/shinko/agri/farmland/nouchitenyou.html", "source": "浜松市公式サイト" }
+          {
+            "label": "農地を住宅や事業用地として利用したいを見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/shinko/agri/farmland/nouchitenyou.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       },
       {
@@ -904,19 +1095,38 @@
           "心当たりがあれば早めに相談する"
         ],
         "actions": [
-          { "label": "違反転用（農地法違反）について見る", "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/shinko/agri/farmland/ihantenyou.html", "source": "浜松市公式サイト" }
+          {
+            "label": "違反転用（農地法違反）について見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/shinko/agri/farmland/ihantenyou.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       }
     ],
     "steps": {
-      "today": ["土地の区域区分(市街化区域か調整区域か)を確認する"],
-      "this_week": ["農業委員会事務局(053-457-2481)に相談する"],
-      "outside": ["必要な届出・許可申請の書類を準備する"]
+      "today": [
+        "土地の区域区分(市街化区域か調整区域か)を確認する"
+      ],
+      "this_week": [
+        "農業委員会事務局(053-457-2481)に相談する"
+      ],
+      "outside": [
+        "必要な届出・許可申請の書類を準備する"
+      ]
     },
     "action_grid": [
-      { "label": "農地転用（届出・許可申請）を見る（浜松市公式）", "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/shinko/agri/farmland/nouten.html" },
-      { "label": "農地区分の照会について見る（浜松市公式）", "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/nouchikubun.html" },
-      { "label": "違反転用について見る（浜松市公式）", "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/shinko/agri/farmland/ihantenyou.html" }
+      {
+        "label": "農地転用（届出・許可申請）を見る（浜松市公式）",
+        "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/shinko/agri/farmland/nouten.html"
+      },
+      {
+        "label": "農地区分の照会について見る（浜松市公式）",
+        "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/nouchikubun.html"
+      },
+      {
+        "label": "違反転用について見る（浜松市公式）",
+        "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/shinko/agri/farmland/ihantenyou.html"
+      }
     ]
   },
   {
@@ -1105,7 +1315,11 @@
           "代理人が提出する場合は委任状が必要"
         ],
         "actions": [
-          { "label": "農地の相続（届出）を見る", "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/shinko/agri/farmland/nouchisouzoku.html", "source": "浜松市公式サイト" }
+          {
+            "label": "農地の相続（届出）を見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/shinko/agri/farmland/nouchisouzoku.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       },
       {
@@ -1118,7 +1332,11 @@
           "放置すると雑草や害虫の問題につながる"
         ],
         "actions": [
-          { "label": "農地を買いたい・借りたいを見る", "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/shinko/agri/farmland/nouchisyutoku.html", "source": "浜松市公式サイト" }
+          {
+            "label": "農地を買いたい・借りたいを見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/shinko/agri/farmland/nouchisyutoku.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       },
       {
@@ -1131,7 +1349,11 @@
           "農地の届出とあわせて確認する"
         ],
         "actions": [
-          { "label": "相続登記の申請義務化を見る", "href": "https://www.moj.go.jp/MINJI/minji05_00590.html", "source": "法務省" }
+          {
+            "label": "相続登記の申請義務化を見る",
+            "href": "https://www.moj.go.jp/MINJI/minji05_00590.html",
+            "source": "法務省"
+          }
         ]
       },
       {
@@ -1144,19 +1366,38 @@
           "地域計画への影響も考慮される"
         ],
         "actions": [
-          { "label": "所有者不明農地の活用について見る", "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/shinko/agri/farmland/syoyuusyafumeinouchi.html", "source": "浜松市公式サイト" }
+          {
+            "label": "所有者不明農地の活用について見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/shinko/agri/farmland/syoyuusyafumeinouchi.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       }
     ],
     "steps": {
-      "today": ["相続した農地の場所・面積・地目を確認する"],
-      "this_week": ["農業委員会事務局(担当地域の窓口)に相続の届出を相談する"],
-      "outside": ["耕作の予定がなければ農地バンク等の活用も検討する"]
+      "today": [
+        "相続した農地の場所・面積・地目を確認する"
+      ],
+      "this_week": [
+        "農業委員会事務局(担当地域の窓口)に相続の届出を相談する"
+      ],
+      "outside": [
+        "耕作の予定がなければ農地バンク等の活用も検討する"
+      ]
     },
     "action_grid": [
-      { "label": "農地の相続（届出）を見る（浜松市公式）", "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/shinko/agri/farmland/nouchisouzoku.html" },
-      { "label": "所有者不明農地の活用について見る（浜松市公式）", "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/shinko/agri/farmland/syoyuusyafumeinouchi.html" },
-      { "label": "相続登記の申請義務化を見る（法務省）", "href": "https://www.moj.go.jp/MINJI/minji05_00590.html" }
+      {
+        "label": "農地の相続（届出）を見る（浜松市公式）",
+        "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/shinko/agri/farmland/nouchisouzoku.html"
+      },
+      {
+        "label": "所有者不明農地の活用について見る（浜松市公式）",
+        "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/shinko/agri/farmland/syoyuusyafumeinouchi.html"
+      },
+      {
+        "label": "相続登記の申請義務化を見る（法務省）",
+        "href": "https://www.moj.go.jp/MINJI/minji05_00590.html"
+      }
     ]
   },
   {
@@ -1214,7 +1455,11 @@
           "土地の所在地で担当窓口が変わる"
         ],
         "actions": [
-          { "label": "農地区分の照会について見る", "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/nouchikubun.html", "source": "浜松市公式サイト" }
+          {
+            "label": "農地区分の照会について見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/nouchikubun.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       },
       {
@@ -1227,7 +1472,11 @@
           "決定まで半年〜1年程度かかる"
         ],
         "actions": [
-          { "label": "青地を白地にしたい（除外）を見る", "href": "https://www.city.hamamatsu.shizuoka.jp/nouriyou/jogai/jogai2.html", "source": "浜松市公式サイト" }
+          {
+            "label": "青地を白地にしたい（除外）を見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/nouriyou/jogai/jogai2.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       },
       {
@@ -1240,7 +1489,11 @@
           "元城町の本庁舎内"
         ],
         "actions": [
-          { "label": "産業部農地利用課に相談する", "href": "tel:053-457-2335", "source": "浜松市公式サイト" }
+          {
+            "label": "産業部農地利用課に相談する",
+            "href": "tel:053-457-2335",
+            "source": "浜松市公式サイト"
+          }
         ]
       },
       {
@@ -1253,19 +1506,38 @@
           "天竜区は農業振興課天竜農業グループ(053-922-0030)も窓口"
         ],
         "actions": [
-          { "label": "「農地」について（農業委員会）を見る", "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/shinko/agri/farmland/nouchi.html", "source": "浜松市公式サイト" }
+          {
+            "label": "「農地」について（農業委員会）を見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/shinko/agri/farmland/nouchi.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       }
     ],
     "steps": {
-      "today": ["土地が農用地区域(青地)かどうかを確認する"],
-      "this_week": ["担当窓口(地域による)に相談し、次の受付時期を確認する"],
-      "outside": ["6つの要件を満たしているか整理し、申出書類を準備する"]
+      "today": [
+        "土地が農用地区域(青地)かどうかを確認する"
+      ],
+      "this_week": [
+        "担当窓口(地域による)に相談し、次の受付時期を確認する"
+      ],
+      "outside": [
+        "6つの要件を満たしているか整理し、申出書類を準備する"
+      ]
     },
     "action_grid": [
-      { "label": "青地を白地にしたい（除外）を見る（浜松市公式）", "href": "https://www.city.hamamatsu.shizuoka.jp/nouriyou/jogai/jogai2.html" },
-      { "label": "農地区分の照会について見る（浜松市公式）", "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/nouchikubun.html" },
-      { "label": "「農地」について（農業委員会）を見る（浜松市公式）", "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/shinko/agri/farmland/nouchi.html" }
+      {
+        "label": "青地を白地にしたい（除外）を見る（浜松市公式）",
+        "href": "https://www.city.hamamatsu.shizuoka.jp/nouriyou/jogai/jogai2.html"
+      },
+      {
+        "label": "農地区分の照会について見る（浜松市公式）",
+        "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/nouchikubun.html"
+      },
+      {
+        "label": "「農地」について（農業委員会）を見る（浜松市公式）",
+        "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/shinko/agri/farmland/nouchi.html"
+      }
     ]
   },
   {
@@ -1323,7 +1595,11 @@
           "許可前の契約・引き渡しはできない"
         ],
         "actions": [
-          { "label": "農地を買いたい・借りたいを見る", "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/shinko/agri/farmland/nouchisyutoku.html", "source": "浜松市公式サイト" }
+          {
+            "label": "農地を買いたい・借りたいを見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/shinko/agri/farmland/nouchisyutoku.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       },
       {
@@ -1336,7 +1612,11 @@
           "個人での借り手探しが難しいときの選択肢"
         ],
         "actions": [
-          { "label": "農地中間管理事業について見る", "href": "https://www.shizuoka-nk.or.jp/t-kanri/", "source": "静岡県農業振興公社" }
+          {
+            "label": "農地中間管理事業について見る",
+            "href": "https://www.shizuoka-nk.or.jp/t-kanri/",
+            "source": "静岡県農業振興公社"
+          }
         ]
       },
       {
@@ -1349,7 +1629,11 @@
           "利用には農業委員会への相談が前提"
         ],
         "actions": [
-          { "label": "農地の貸借（農地バンク事業）を見る", "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/20220411.html", "source": "浜松市公式サイト" }
+          {
+            "label": "農地の貸借（農地バンク事業）を見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/20220411.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       },
       {
@@ -1362,19 +1646,38 @@
           "売却・貸し出し・農地バンクなど選択肢がある"
         ],
         "actions": [
-          { "label": "「農地」について（農業委員会）を見る", "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/shinko/agri/farmland/nouchi.html", "source": "浜松市公式サイト" }
+          {
+            "label": "「農地」について（農業委員会）を見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/shinko/agri/farmland/nouchi.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       }
     ],
     "steps": {
-      "today": ["農地の場所・面積・現況を整理する"],
-      "this_week": ["農業委員会事務局(担当地域の窓口)に売買・貸借の相談をする"],
-      "outside": ["農地バンクや農地銀行システムの利用も検討する"]
+      "today": [
+        "農地の場所・面積・現況を整理する"
+      ],
+      "this_week": [
+        "農業委員会事務局(担当地域の窓口)に売買・貸借の相談をする"
+      ],
+      "outside": [
+        "農地バンクや農地銀行システムの利用も検討する"
+      ]
     },
     "action_grid": [
-      { "label": "農地を買いたい・借りたいを見る（浜松市公式）", "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/shinko/agri/farmland/nouchisyutoku.html" },
-      { "label": "農地の貸借（農地バンク事業）を見る（浜松市公式）", "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/20220411.html" },
-      { "label": "農地中間管理事業について見る（静岡県農業振興公社）", "href": "https://www.shizuoka-nk.or.jp/t-kanri/" }
+      {
+        "label": "農地を買いたい・借りたいを見る（浜松市公式）",
+        "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/shinko/agri/farmland/nouchisyutoku.html"
+      },
+      {
+        "label": "農地の貸借（農地バンク事業）を見る（浜松市公式）",
+        "href": "https://www.city.hamamatsu.shizuoka.jp/nogyoi/20220411.html"
+      },
+      {
+        "label": "農地中間管理事業について見る（静岡県農業振興公社）",
+        "href": "https://www.shizuoka-nk.or.jp/t-kanri/"
+      }
     ]
   },
   {
@@ -1436,7 +1739,11 @@
           "やさしい日本語や多言語資料も用意"
         ],
         "actions": [
-          { "label": "浜松市の多文化共生・国際交流を見る", "href": "https://www.city.hamamatsu.shizuoka.jp/kokusai/tabunka/index.html", "source": "浜松市公式サイト" }
+          {
+            "label": "浜松市の多文化共生・国際交流を見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/kokusai/tabunka/index.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       },
       {
@@ -1449,7 +1756,11 @@
           "手続きに必要な書類は事前に確認する"
         ],
         "actions": [
-          { "label": "浜松市多文化共生センターを見る（地図）", "href": "https://www.city.hamamatsu.shizuoka.jp/maps/c-tabunkakyousei.html", "source": "浜松市公式サイト" }
+          {
+            "label": "浜松市多文化共生センターを見る（地図）",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/maps/c-tabunkakyousei.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       },
       {
@@ -1462,7 +1773,11 @@
           "多文化共生センターが窓口のひとつ"
         ],
         "actions": [
-          { "label": "外国人の雇用・就労に関する相談事業を見る", "href": "https://www.city.hamamatsu.shizuoka.jp/zaisek/budget/budget02/detail/d_072.html", "source": "浜松市公式サイト" }
+          {
+            "label": "外国人の雇用・就労に関する相談事業を見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/zaisek/budget/budget02/detail/d_072.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       },
       {
@@ -1475,19 +1790,38 @@
           "日本語学習の相談ができる"
         ],
         "actions": [
-          { "label": "浜松市外国人学習支援センターを見る", "href": "https://www.city.hamamatsu.shizuoka.jp/hamaj/11japanese/11_1.html", "source": "浜松市公式サイト" }
+          {
+            "label": "浜松市外国人学習支援センターを見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/hamaj/11japanese/11_1.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       }
     ],
     "steps": {
-      "today": ["相談したい内容(生活・手続き・仕事など)を整理する"],
-      "this_week": ["多文化共生センター(053-458-2170)に電話または来所で相談する"],
-      "outside": ["住民登録などはお住まいの区役所で手続きする"]
+      "today": [
+        "相談したい内容(生活・手続き・仕事など)を整理する"
+      ],
+      "this_week": [
+        "多文化共生センター(053-458-2170)に電話または来所で相談する"
+      ],
+      "outside": [
+        "住民登録などはお住まいの区役所で手続きする"
+      ]
     },
     "action_grid": [
-      { "label": "浜松市の多文化共生・国際交流を見る（浜松市公式）", "href": "https://www.city.hamamatsu.shizuoka.jp/kokusai/tabunka/index.html" },
-      { "label": "浜松市多文化共生センターを見る（地図）（浜松市公式）", "href": "https://www.city.hamamatsu.shizuoka.jp/maps/c-tabunkakyousei.html" },
-      { "label": "浜松市外国人学習支援センターを見る（浜松市公式）", "href": "https://www.city.hamamatsu.shizuoka.jp/hamaj/11japanese/11_1.html" }
+      {
+        "label": "浜松市の多文化共生・国際交流を見る（浜松市公式）",
+        "href": "https://www.city.hamamatsu.shizuoka.jp/kokusai/tabunka/index.html"
+      },
+      {
+        "label": "浜松市多文化共生センターを見る（地図）（浜松市公式）",
+        "href": "https://www.city.hamamatsu.shizuoka.jp/maps/c-tabunkakyousei.html"
+      },
+      {
+        "label": "浜松市外国人学習支援センターを見る（浜松市公式）",
+        "href": "https://www.city.hamamatsu.shizuoka.jp/hamaj/11japanese/11_1.html"
+      }
     ]
   },
   {
@@ -1549,7 +1883,11 @@
           "予約は早めに行う"
         ],
         "actions": [
-          { "label": "市民相談・交通事故相談・消費生活相談を見る", "href": "https://www.city.hamamatsu.shizuoka.jp/kurashi/shiminnsoudann.html", "source": "浜松市公式サイト" }
+          {
+            "label": "市民相談・交通事故相談・消費生活相談を見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/kurashi/shiminnsoudann.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       },
       {
@@ -1562,7 +1900,11 @@
           "一時保育の利用も可能(要事前予約)"
         ],
         "actions": [
-          { "label": "あいホール相談室を見る", "href": "https://www.city.hamamatsu.shizuoka.jp/jose/together/soudan.html", "source": "浜松市公式サイト" }
+          {
+            "label": "あいホール相談室を見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/jose/together/soudan.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       },
       {
@@ -1575,7 +1917,11 @@
           "早めの相談で選択肢が広がる"
         ],
         "actions": [
-          { "label": "市民相談窓口を見る", "href": "https://www.city.hamamatsu.shizuoka.jp/kurashi/shiminnsoudann.html", "source": "浜松市公式サイト" }
+          {
+            "label": "市民相談窓口を見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/kurashi/shiminnsoudann.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       },
       {
@@ -1588,19 +1934,38 @@
           "相談員が中立的な立場で対応する"
         ],
         "actions": [
-          { "label": "各種相談窓口一覧を見る", "href": "https://www.city.hamamatsu.shizuoka.jp/jose/together/soudanmadoguchi.html", "source": "浜松市公式サイト" }
+          {
+            "label": "各種相談窓口一覧を見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/jose/together/soudanmadoguchi.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       }
     ],
     "steps": {
-      "today": ["相談したい内容(法律・行政・人権など)を整理する"],
-      "this_week": ["市民相談窓口(053-457-2025)に電話して予約する"],
-      "outside": ["必要な資料(契約書・通知書など)を準備しておく"]
+      "today": [
+        "相談したい内容(法律・行政・人権など)を整理する"
+      ],
+      "this_week": [
+        "市民相談窓口(053-457-2025)に電話して予約する"
+      ],
+      "outside": [
+        "必要な資料(契約書・通知書など)を準備しておく"
+      ]
     },
     "action_grid": [
-      { "label": "市民相談・交通事故相談・消費生活相談を見る（浜松市公式）", "href": "https://www.city.hamamatsu.shizuoka.jp/kurashi/shiminnsoudann.html" },
-      { "label": "あいホール相談室を見る（浜松市公式）", "href": "https://www.city.hamamatsu.shizuoka.jp/jose/together/soudan.html" },
-      { "label": "各種相談窓口一覧を見る（浜松市公式）", "href": "https://www.city.hamamatsu.shizuoka.jp/jose/together/soudanmadoguchi.html" }
+      {
+        "label": "市民相談・交通事故相談・消費生活相談を見る（浜松市公式）",
+        "href": "https://www.city.hamamatsu.shizuoka.jp/kurashi/shiminnsoudann.html"
+      },
+      {
+        "label": "あいホール相談室を見る（浜松市公式）",
+        "href": "https://www.city.hamamatsu.shizuoka.jp/jose/together/soudan.html"
+      },
+      {
+        "label": "各種相談窓口一覧を見る（浜松市公式）",
+        "href": "https://www.city.hamamatsu.shizuoka.jp/jose/together/soudanmadoguchi.html"
+      }
     ]
   },
   {
@@ -1658,7 +2023,11 @@
           "収入・資産の状況を伝えて相談する"
         ],
         "actions": [
-          { "label": "生活困窮者自立支援を見る", "href": "https://www.city.hamamatsu.shizuoka.jp/fukushisomu/bid/tsunagari.html", "source": "浜松市公式サイト" }
+          {
+            "label": "生活困窮者自立支援を見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/fukushisomu/bid/tsunagari.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       },
       {
@@ -1671,7 +2040,11 @@
           "困窮の程度に応じて支給内容が決まる"
         ],
         "actions": [
-          { "label": "生活保護を見る", "href": "https://www.city.hamamatsu.shizuoka.jp/fukushisomu/welfare/life/index.html", "source": "浜松市公式サイト" }
+          {
+            "label": "生活保護を見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/fukushisomu/welfare/life/index.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       },
       {
@@ -1684,7 +2057,11 @@
           "早めの相談で対象になるか確認できる"
         ],
         "actions": [
-          { "label": "生活困窮者自立支援を見る", "href": "https://www.city.hamamatsu.shizuoka.jp/fukushisomu/bid/tsunagari.html", "source": "浜松市公式サイト" }
+          {
+            "label": "生活困窮者自立支援を見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/fukushisomu/bid/tsunagari.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       },
       {
@@ -1697,19 +2074,38 @@
           "福祉事務所を通じて申し込む"
         ],
         "actions": [
-          { "label": "各種相談窓口一覧を見る", "href": "https://www.city.hamamatsu.shizuoka.jp/jose/together/soudanmadoguchi.html", "source": "浜松市公式サイト" }
+          {
+            "label": "各種相談窓口一覧を見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/jose/together/soudanmadoguchi.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       }
     ],
     "steps": {
-      "today": ["収入・支出・借入などの状況を簡単に整理する"],
-      "this_week": ["お住まいの区の福祉事務所に電話で相談する"],
-      "outside": ["必要に応じて生活保護の申請や給付金の手続きに進む"]
+      "today": [
+        "収入・支出・借入などの状況を簡単に整理する"
+      ],
+      "this_week": [
+        "お住まいの区の福祉事務所に電話で相談する"
+      ],
+      "outside": [
+        "必要に応じて生活保護の申請や給付金の手続きに進む"
+      ]
     },
     "action_grid": [
-      { "label": "生活困窮者自立支援を見る（浜松市公式）", "href": "https://www.city.hamamatsu.shizuoka.jp/fukushisomu/bid/tsunagari.html" },
-      { "label": "生活保護を見る（浜松市公式）", "href": "https://www.city.hamamatsu.shizuoka.jp/fukushisomu/welfare/life/index.html" },
-      { "label": "各種相談窓口一覧を見る（浜松市公式）", "href": "https://www.city.hamamatsu.shizuoka.jp/jose/together/soudanmadoguchi.html" }
+      {
+        "label": "生活困窮者自立支援を見る（浜松市公式）",
+        "href": "https://www.city.hamamatsu.shizuoka.jp/fukushisomu/bid/tsunagari.html"
+      },
+      {
+        "label": "生活保護を見る（浜松市公式）",
+        "href": "https://www.city.hamamatsu.shizuoka.jp/fukushisomu/welfare/life/index.html"
+      },
+      {
+        "label": "各種相談窓口一覧を見る（浜松市公式）",
+        "href": "https://www.city.hamamatsu.shizuoka.jp/jose/together/soudanmadoguchi.html"
+      }
     ]
   },
   {
@@ -1771,7 +2167,11 @@
           "写真と位置情報があると対応が早い"
         ],
         "actions": [
-          { "label": "道路損傷通報システム「いっちゃお!」を見る", "href": "https://www.city.hamamatsu.shizuoka.jp/dourohozen/icchao.html", "source": "浜松市公式サイト" }
+          {
+            "label": "道路損傷通報システム「いっちゃお!」を見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/dourohozen/icchao.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       },
       {
@@ -1784,7 +2184,11 @@
           "危険度が高ければ電話連絡も検討"
         ],
         "actions": [
-          { "label": "道路損傷通報システム「いっちゃお！」を見る", "href": "https://www.city.hamamatsu.shizuoka.jp/dourohozen/icchao.html", "source": "浜松市公式サイト" }
+          {
+            "label": "道路損傷通報システム「いっちゃお！」を見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/dourohozen/icchao.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       },
       {
@@ -1797,7 +2201,11 @@
           "夜間の安全にかかわるため早めに通報"
         ],
         "actions": [
-          { "label": "道路の損傷を見つけたときは？を見る", "href": "https://www.city.hamamatsu.shizuoka.jp/dourohozen/traffic/road_youbou_syuuzen/index.html", "source": "浜松市公式サイト" }
+          {
+            "label": "道路の損傷を見つけたときは？を見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/dourohozen/traffic/road_youbou_syuuzen/index.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       },
       {
@@ -1810,19 +2218,38 @@
           "市道と管理者が異なる点に注意"
         ],
         "actions": [
-          { "label": "道路の管理区分、お問い合わせ先を見る", "href": "https://www.city.hamamatsu.shizuoka.jp/dourohozen/traffic/road_kubun/index.html", "source": "浜松市公式サイト" }
+          {
+            "label": "道路の管理区分、お問い合わせ先を見る",
+            "href": "https://www.city.hamamatsu.shizuoka.jp/dourohozen/traffic/road_kubun/index.html",
+            "source": "浜松市公式サイト"
+          }
         ]
       }
     ],
     "steps": {
-      "today": ["場所と状況を写真に撮っておく"],
-      "this_week": ["LINE「いっちゃお!」で通報するか、道路保全課(053-457-2425)に電話する"],
-      "outside": ["緊急性が高い場合はすぐに電話連絡する"]
+      "today": [
+        "場所と状況を写真に撮っておく"
+      ],
+      "this_week": [
+        "LINE「いっちゃお!」で通報するか、道路保全課(053-457-2425)に電話する"
+      ],
+      "outside": [
+        "緊急性が高い場合はすぐに電話連絡する"
+      ]
     },
     "action_grid": [
-      { "label": "道路損傷通報システム「いっちゃお!」を見る（浜松市公式）", "href": "https://www.city.hamamatsu.shizuoka.jp/dourohozen/icchao.html" },
-      { "label": "道路の管理区分、お問い合わせ先を見る（浜松市公式）", "href": "https://www.city.hamamatsu.shizuoka.jp/dourohozen/traffic/road_kubun/index.html" },
-      { "label": "よくある質問：道路・交通・河川を見る（浜松市公式）", "href": "https://www.city.hamamatsu.shizuoka.jp/faq/kurashi-tetsuzuki/doro/index.html" }
+      {
+        "label": "道路損傷通報システム「いっちゃお!」を見る（浜松市公式）",
+        "href": "https://www.city.hamamatsu.shizuoka.jp/dourohozen/icchao.html"
+      },
+      {
+        "label": "道路の管理区分、お問い合わせ先を見る（浜松市公式）",
+        "href": "https://www.city.hamamatsu.shizuoka.jp/dourohozen/traffic/road_kubun/index.html"
+      },
+      {
+        "label": "よくある質問：道路・交通・河川を見る（浜松市公式）",
+        "href": "https://www.city.hamamatsu.shizuoka.jp/faq/kurashi-tetsuzuki/doro/index.html"
+      }
     ]
   },
   {
@@ -1970,15 +2397,15 @@
     ],
     "update": {
       "title": "空き家解体補助：2026年度の事前相談と主な条件",
-      "checked": "2026-11-18",
+      "checked": "2026-12-12",
       "sections": [
         [
-          "事前相談は12月25日必着",
-          "事前相談の受付期間は2026年4月20日〜12月25日。先着順の仮受付で、申請は定員20名と案内されています。11月18日時点の残枠はこのサイトでは確定できません。工事の契約・着手前に、市民生活課053-457-2231へ手順を確認してください。"
+          "2026年12月25日（金）までに事前相談書類を提出",
+          "浜松市市民生活課へ郵送し、12月25日までに届く必要があります。事前相談と補助金の申請は別の手続きです。申請は先着順で定員20名のため、工事の契約前に市民生活課（053-457-2231）へ受付状況と手順を確認してください。"
         ],
         [
-          "相続・建築時期・利用状況の条件がある",
-          "1981年5月31日以前に建築済み等、2022年12月31日以前の相続・遺贈、過去1年以上の空き家、相続人等の建物登記、指定団体による売却不可能との判定など、全要件を満たす必要があります。単に古い家であれば対象になる制度ではありません。"
+          "相続・建築時期などの要件を確認",
+          "1981年5月31日以前に建築済みまたは建築確認済みの戸建てで、2022年12月31日以前に相続か遺贈が発生し、申請前の1年間は空き家であることなどが条件です。市が指定団体に依頼する売却可否の判定は建物が対象です。登記や共有者の同意を含め、市が示す全要件をご確認ください。"
         ],
         [
           "家財処分費は解体費と分ける",

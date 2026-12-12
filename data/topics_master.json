@@ -59,7 +59,7 @@
   "ai_checked_date": "2026-07-04",
   "ai_notes": "放課後児童会の呼称・申込時期・必要書類・減免制度を公式/ぴっぴサイトで確認。窓口は施設（学童保育所）単位で異なり「区で1か所」ではない点に注意。",
   "verified_by": "ai",
-  "supplement_checked_date": "2026-11-18",
+  "supplement_checked_date": "2026-12-12",
   "supplement_scope": "2027年4月の学童申込み：新規と継続で期限が違う"
  },
  {
@@ -1633,7 +1633,7 @@
   },
   "ai_checked_date": "2026-07-04",
   "ai_notes": "空き家バンク・解体補助の担当課と電話番号を確認。補助制度は年度ごとに条件が変わるため「確認中」寄りの慎重な表現にした。相続空き家系のため富士ヶ丘サービスへの控えめな案内を1箇所含めた。",
-  "supplement_checked_date": "2026-11-18",
+  "supplement_checked_date": "2026-12-12",
   "supplement_scope": "空き家解体補助：2026年度の事前相談と主な条件"
  },
  {
@@ -1848,7 +1848,7 @@
   },
   "ai_checked_date": "2026-07-04",
   "ai_notes": "使う・貸す・売る・解体するの4パターンで整理。補助制度は年度変動があるため断定を避けた。相続空き家系のため富士ヶ丘サービスへの控えめな案内を1箇所含めた。",
-  "supplement_checked_date": "2026-11-18",
+  "supplement_checked_date": "2026-12-12",
   "supplement_scope": "空き家解体補助：2026年度の事前相談と主な条件"
  },
  {
@@ -2487,7 +2487,7 @@
   "status": "ai-checked",
   "ai_checked_date": "2026-07-04",
   "ai_notes": "一時預かりは各施設への直接申込みが基本であること、子育て情報サイト「ぴっぴ」で空き状況検索ができることを確認。幼児教育・保育課の電話番号は検索結果で053-457-2826という情報を得たが、公式ページでの直接確認ができなかったため確認中扱いとした。",
-  "supplement_checked_date": "2026-11-24",
+  "supplement_checked_date": "2026-12-12",
   "supplement_scope": "2027年4月入園と、年度途中の入園を分けて確認"
  },
  {
@@ -2558,7 +2558,7 @@
   "status": "ai-checked",
   "ai_checked_date": "2026-07-04",
   "ai_notes": "私立と市立で担当課が分かれる（幼保支援課053-457-2827、幼保運営課053-457-2114）ことをこども家庭部組織ページで確認。案内動画ページで施設種類の違いと申込みの流れが案内されていることを確認。",
-  "supplement_checked_date": "2026-11-18",
+  "supplement_checked_date": "2026-12-12",
   "supplement_scope": "2027年4月入園と、年度途中の入園を分けて確認"
  },
  {
@@ -3685,7 +3685,7 @@
   },
   "ai_checked_date": "2026-07-04",
   "ai_notes": "無料耐震診断（TOUKAI-0）は令和8年度で終了予定との記載を確認。空き家解体補助（空家等除却促進事業費補助金）は解体費用の3分の1・最大50万円、事前相談期間が定められていることを確認。",
-  "supplement_checked_date": "2026-11-18",
+  "supplement_checked_date": "2026-12-12",
   "supplement_scope": "空き家解体補助：2026年度の事前相談と主な条件"
  },
  {
@@ -4047,7 +4047,7 @@
   },
   "ai_checked_date": "2026-07-04",
   "ai_notes": "総合窓口は市民生活課だが、区ごとの近隣相談窓口（中央区は区振興課・東西南行政センター、浜名区は北行政センター・区振興課、天竜区は区振興課）が別途あることをWebFetchで確認。富士ヶ丘サービスへの控えめな案内を含めた。",
-  "supplement_checked_date": "2026-11-18",
+  "supplement_checked_date": "2026-12-12",
   "supplement_scope": "空き家解体補助：2026年度の事前相談と主な条件"
  },
  {
@@ -6154,7 +6154,7 @@
   "ai_checked_date": "2026-07-04",
   "ai_notes": "住民票・戸籍・印鑑登録証明書・附票それぞれの請求方法（窓口/コンビニ/郵送）を公式サイトで確認。戸籍は本籍地限定である点を明記。",
   "verified_by": "ai",
-  "supplement_checked_date": "2026-11-24",
+  "supplement_checked_date": "2026-12-12",
   "supplement_scope": "11月21〜23日は証明書コンビニ交付が休止"
  },
  {
@@ -6718,7 +6718,7 @@
   "ai_checked_date": "2026-07-04",
   "ai_notes": "申請4方式・受取方法・日曜交付・代理受取制度を公式サイトで確認。",
   "verified_by": "ai",
-  "supplement_checked_date": "2026-11-18",
+  "supplement_checked_date": "2026-12-12",
   "supplement_scope": "11月21〜23日は証明書コンビニ交付が休止"
  },
  {
@@ -6917,7 +6917,7 @@
   "ai_checked_date": "2026-07-04",
   "ai_notes": "住民票の写し請求の3方式（窓口/コンビニ/郵送）、代理・法人請求の扱いを公式サイトで確認。",
   "verified_by": "ai",
-  "supplement_checked_date": "2026-11-18",
+  "supplement_checked_date": "2026-12-12",
   "supplement_scope": "11月21〜23日は証明書コンビニ交付が休止"
  },
  {
@@ -8209,7 +8209,7 @@
   },
   "ai_checked_date": "2026-07-04",
   "ai_notes": "空き家問い合わせ先一覧（市民生活課＋区ごとの窓口）をWebFetchで確認。富士ヶ丘サービスへの控えめな案内をqa/tabsに追加。",
-  "supplement_checked_date": "2026-11-18",
+  "supplement_checked_date": "2026-12-12",
   "supplement_scope": "空き家解体補助：2026年度の事前相談と主な条件"
  },
  {
@@ -8535,7 +8535,7 @@
   },
   "ai_checked_date": "2026-07-04",
   "ai_notes": "申請方法（スマホ・PC・郵便・サポート窓口）と、受取窓口が区ごとに分かれることをWebFetchで確認。代理受取・日曜交付のページも実在確認済み。",
-  "supplement_checked_date": "2026-11-18",
+  "supplement_checked_date": "2026-12-12",
   "supplement_scope": "11月21〜23日は証明書コンビニ交付が休止"
  },
  {
@@ -9037,7 +9037,7 @@
   },
   "ai_checked_date": "2026-07-04",
   "ai_notes": "証明書の種類ごとに担当課が異なること、コンビニ交付・オンライン申請の対応をWebFetchで確認。「土・日曜日に税務証明書をとることができますか」の個別FAQページは404だったため、税務各種証明書（個人）ページに差し替え。",
-  "supplement_checked_date": "2026-11-18",
+  "supplement_checked_date": "2026-12-12",
   "supplement_scope": "11月21〜23日は証明書コンビニ交付が休止"
  },
  {
@@ -9142,7 +9142,7 @@
    }
   ],
   "facts": {},
-  "supplement_checked_date": "2026-11-24",
+  "supplement_checked_date": "2026-12-12",
   "supplement_scope": "浜松市のパスポート｜申請前の準備と11月の停止日"
  },
  {

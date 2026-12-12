@@ -1,0 +1,197 @@
+{
+  "aliases": {
+    "education/after-school-club": [
+      "学童 申込",
+      "学童の申込み",
+      "放課後児童会",
+      "放課後の預け先"
+    ],
+    "emergency/emergency-medical": [
+      "#7119",
+      "#8000",
+      "7119",
+      "8000",
+      "救急車",
+      "救急電話相談",
+      "子ども 発熱",
+      "子ども 急病",
+      "こども救急"
+    ],
+    "health-medical/holiday-night-emergency-care": [
+      "休日当番医",
+      "当番医",
+      "夜間診療",
+      "休日診療",
+      "夜間救急室",
+      "夜間 病院"
+    ],
+    "family-grow/nursery-childcare": [
+      "保育園 申込",
+      "保育園 二次受付",
+      "保活",
+      "希望園変更",
+      "保育園 空き状況"
+    ],
+    "housing/sell-house": [
+      "実家 売却",
+      "家 売却",
+      "実家を売る",
+      "家を売りたい",
+      "不動産 査定",
+      "売却相談",
+      "土地を売る",
+      "自宅の売却"
+    ],
+    "housing/vacant-house": [
+      "空き家 解体 補助金",
+      "空家",
+      "空き家 解体費",
+      "空き家 管理",
+      "除却"
+    ],
+    "housing/clean-parents-house": [
+      "実家じまい",
+      "実家の片付け",
+      "遺品整理"
+    ],
+    "start-living/garbage-sorting-calendar": [
+      "ごみ",
+      "ごみ 収集日",
+      "ごみ 分別",
+      "ごみの収集日",
+      "ごみ分別カレンダー",
+      "ごみ出し",
+      "ごみの日",
+      "ごみ いつ",
+      "年末年始 ごみ",
+      "ごみカレンダー",
+      "ごみの日程"
+    ],
+    "start-living/bulky-garbage-dropoff": [
+      "連絡ごみ",
+      "粗大ごみ 持ち込み",
+      "粗大ごみ 予約"
+    ],
+    "start-living/certificates": [
+      "コンビニ交付",
+      "住民票 コンビニ",
+      "証明書 コンビニ",
+      "住民票 コンビニ 休止",
+      "コンビニ 住民票",
+      "年末年始 証明書",
+      "12月23日",
+      "戸籍 休止",
+      "戸籍 12月23日",
+      "戸籍の附票",
+      "戸籍 コンビニ"
+    ],
+    "start-living/city-hall-branches": [
+      "区役所",
+      "市役所",
+      "行政センター",
+      "中央区役所",
+      "浜名区役所",
+      "天竜区役所",
+      "市役所 窓口",
+      "市民サービスセンター"
+    ],
+    "start-living/water-start-stop-fees": [
+      "水道 開栓",
+      "水道 解約",
+      "水道 引っ越し"
+    ],
+    "parents-care/care-started": [
+      "親の介護",
+      "親 介護",
+      "介護 相談",
+      "親が倒れた後の介護"
+    ],
+    "parents-care/community-support-center": [
+      "包括支援センター",
+      "地域包括",
+      "親 介護 相談"
+    ],
+    "troubles-consult/vacant-house-consultation": [
+      "実家じまい 相談",
+      "空き家 相談",
+      "実家の相談"
+    ],
+    "end-of-life/bereavement-procedures": [
+      "親が亡くなった",
+      "家族が亡くなった",
+      "死亡 手続き",
+      "おくやみ"
+    ],
+    "end-of-life/inherited-vacant-house": [
+      "相続 空き家 解体",
+      "空き家 相続"
+    ],
+    "living-soon/moving-decided": [
+      "引っ越し",
+      "引越し 準備"
+    ],
+    "start-living/moved-in": [
+      "転入",
+      "転入届",
+      "転入 手続き",
+      "引っ越してきた"
+    ],
+    "start-living/moving-address-change": [
+      "転居",
+      "住所変更",
+      "転居届",
+      "転入届"
+    ],
+    "start-living/passport": [
+      "旅券 申請停止",
+      "パスポート 受取",
+      "パスポート 申請停止",
+      "パスポート 日曜"
+    ]
+  },
+  "extra": [
+    {
+      "href": "/kurashi-calendar/",
+      "title": "ごみ・暮らしカレンダー",
+      "icon": "🗓️",
+      "category": "暮らしの予定",
+      "synonyms": [
+        "暮らしカレンダー",
+        "ごみの日 カレンダー",
+        "地区別 ごみ",
+        "ごみカレンダー",
+        "締切カレンダー",
+        "天竜区 ごみ",
+        "中央区 ごみ",
+        "浜名区 ごみ",
+        "休日当番医 カレンダー"
+      ]
+    },
+    {
+      "href": "/updates/",
+      "title": "浜松市の手続きの締切・更新記録",
+      "icon": "📅",
+      "category": "暮らしの予定",
+      "synonyms": [
+        "申請期限",
+        "締切",
+        "最新情報",
+        "年末年始",
+        "更新情報"
+      ]
+    },
+    {
+      "href": "/discover/hamamatsu-observatory-festival-2026/",
+      "title": "浜松市天文台まつり（2026年12月12・13日）",
+      "icon": "🔭",
+      "category": "お出かけ",
+      "synonyms": [
+        "天文台",
+        "天文台まつり",
+        "星空観望会",
+        "天文工作"
+      ],
+      "end": "2026-12-13"
+    }
+  ]
+}
