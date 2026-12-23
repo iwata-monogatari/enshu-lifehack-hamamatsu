@@ -57,7 +57,7 @@ function main() {
         icon: topic.icon,
         title: topic.title,
         category: topic.category,
-        label: labels.get(topic.href) || topic.title,
+        label: labels.get(topic.href) || topic.label || topic.title,
         synonyms: [...new Set([...(topic.synonyms || []), ...(terms.aliases[topic.href.slice(6,-1)] || [])])],
         ...(topic.end ? { end: topic.end } : {}),
         lead,
