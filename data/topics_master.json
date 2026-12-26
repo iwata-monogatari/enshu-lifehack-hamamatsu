@@ -8982,14 +8982,16 @@
  {
   "href": "/life/work-life/tax-certificates/",
   "icon": "💴",
-  "title": "証明書の申請は、必要な証明年度と申請方法を先に確認する",
+  "title": "浜松市の所得・課税・納税証明書｜コンビニ交付と申請方法",
   "category": "働く・暮らす",
   "synonyms": [
    "納税証明書",
    "課税証明書",
+   "所得証明書",
    "コンビニ交付休止",
-   "11月21日",
-   "住民票 手数料"
+   "税務証明書",
+   "証明書 年末年始",
+   "税証明 代理申請"
   ],
   "tier": "common",
   "source_iwata": [
@@ -9039,6 +9041,16 @@
    {
     "url": "https://www.city.hamamatsu.shizuoka.jp/shiminze/zei/shotoku_shoumei.html",
     "label": "所得証明書：名称・様式と年度"
+   },
+   {
+    "url": "https://www.city.hamamatsu.shizuoka.jp/zei-soumu/documents/20161011.html",
+    "label": "税務証明書のコンビニ交付",
+    "confidence": "high"
+   },
+   {
+    "url": "https://www.city.hamamatsu.shizuoka.jp/noze/zei/nouzei_shoumei.html",
+    "label": "市税の納税証明書（個人）",
+    "confidence": "high"
    }
   ],
   "facts": {
@@ -9047,8 +9059,8 @@
   },
   "ai_checked_date": "2026-07-04",
   "ai_notes": "証明書の種類ごとに担当課が異なること、コンビニ交付・オンライン申請の対応をWebFetchで確認。「土・日曜日に税務証明書をとることができますか」の個別FAQページは404だったため、税務各種証明書（個人）ページに差し替え。",
-  "supplement_checked_date": "2026-12-12",
-  "supplement_scope": "11月21〜23日は証明書コンビニ交付が休止"
+  "supplement_checked_date": "2026-12-26",
+  "supplement_scope": "税務証明2種のコンビニ交付、納税証明の別手続き、年末年始休止及び所得・課税証明の代理申請"
  },
  {
   "href": "/life/work-life/tax-guide/",
