@@ -130,7 +130,7 @@ for g in H['guides']:
   if g['slug']=='visit' and s['title']=='文化・学びを楽しむ':
    body+=VISIT_PHOTOS
  body+=family_service('/guides/'+g['slug']+'/')
- guide_date = EDITED if g['slug'] in ('visit','family-home') else '2026年11月18日'
+ guide_date = g.get('edited', EDITED if g['slug'] in ('visit','family-home') else '2026年11月18日')
  body+=f'<p class="guide-note">{guide_date}編集。手続きの条件・受付状況・出典はリンク先の各ガイドで確認できます。施設の予約や行政申請をこのサイトで受け付けるものではありません。</p>'
  write('/guides/'+g['slug']+'/',g['title'],g['description'],body)
 

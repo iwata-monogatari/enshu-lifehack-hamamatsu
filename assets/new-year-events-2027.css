@@ -1,0 +1,125 @@
+/* 浜松・年末年始特集。共通ヘッダーとフッターのスタイルは維持する。 */
+body.winter27 {
+  --navy:#153649; --teal:#096961; --red:#ae3821; --rule:#d8dfdd;
+  color:#203544; background:#fffdf8;
+}
+.winter27 .nye-skip {position:absolute;top:-80px;left:12px;background:white;padding:10px;z-index:2}
+.winter27 .nye-skip:focus {top:4px}
+.winter27 main [hidden] {display:none!important}
+body.winter27 main {padding:0 0 40px}
+body.winter27 main .wrap, body.winter27 header.site .wrap, body.winter27 .disclaimer .wrap {max-width:1040px}
+.winter27 main :where(button,select) {font:inherit;cursor:pointer;color:var(--navy)}
+.winter27 main :focus-visible {outline:3px solid #0064ae;outline-offset:3px}
+.winter27 main :is(section,h2,article) {scroll-margin-block-start:14px}
+.winter27 .crumbs {font-size:13px;margin:15px 0;color:#526471}
+.winter27 .cover {
+  display:grid;grid-template-columns:40% 60%;background:#fcf0d7;
+  position:relative;isolation:isolate;overflow:hidden;border-radius:12px;
+}
+.winter27 .cover-copy {padding:26px 0 28px 9%;align-self:center;color:var(--navy);z-index:1}
+.winter27 .cover img {width:100%;height:100%;object-fit:cover;display:block}
+.winter27 .cover-copy .edition {color:var(--red);font-size:15px;font-weight:bold;letter-spacing:.1em;display:flex;align-items:center;gap:9px;margin:0}
+.winter27 .edition span {display:inline-block;background:var(--red);border-radius:50% 50% 0 0/100% 100% 0 0;width:24px;height:12px;position:relative}
+.winter27 .edition span::after {position:absolute;content:"";bottom:-4px;left:0;width:100%;height:2px;background:inherit}
+.winter27 .cover h1,.winter27 #schedule h2,.winter27 .more h2 {
+  font-family:"Yu Mincho","Hiragino Mincho ProN","MS PMincho",serif;font-weight:800;
+}
+.winter27 .cover h1 {font-size:clamp(30px,4.55vw,46px);letter-spacing:.025em;line-height:1.35;margin:14px 0 18px}
+.winter27 .cover-copy .range {font:700 clamp(16px,2.05vw,21px)/1.4 Georgia,serif;letter-spacing:.05em;margin:0}
+.winter27 .range span {color:var(--red);margin:0 .12em}
+.winter27 #main .lead {font-size:17px;line-height:1.95;color:var(--navy);margin:19px 0 21px}
+.winter27 .lead strong {color:var(--red);white-space:nowrap}
+.winter27 .archive, .winter27 .empty {padding:16px;background:#fff1da;border-left:4px solid var(--red)}
+.winter27 #choose {padding:19px 22px 13px;background:#fff;border:1px solid var(--rule);border-top:4px solid var(--navy);border-radius:5px}
+.winter27 .controls,.winter27 .summary,.winter27 .controls label,.winter27 .bottom {display:flex;align-items:center;justify-content:space-between;gap:10px}
+.winter27 .controls h2 {font-size:21px;margin:0;color:var(--navy)}
+.winter27 .controls label {font-size:14px;font-weight:bold}
+.winter27 .controls select {font-size:16px;border:1px solid #8b9ca4;border-radius:6px;background:white;min-height:44px;padding:0 12px}
+.winter27 .dates {display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:5px;margin:14px 0 3px}
+.winter27 .dates button {display:flex;flex-direction:column;align-items:center;justify-content:center;padding:7px 0;gap:2px;min-height:60px;border:1px solid #c8d4d6;border-radius:6px;background:#f9fbfb;line-height:1.45;font-size:16px;position:relative}
+.winter27 .dates span {font-size:13px;font-weight:600}
+.winter27 .dates :is(:nth-child(4),:nth-child(6),:nth-child(13),:nth-child(14)) {color:var(--red);background:#fff6ef;border-color:#ecd7cb}
+.winter27 .dates :is(:nth-child(5),:nth-child(12)) {color:#105984;background:#f2f8ff}
+.winter27 .dates [aria-current]::after {content:"";position:absolute;width:15px;height:3px;background:var(--teal);bottom:2px;border-radius:4px}
+.winter27 .dates button:hover {border-color:var(--teal)}
+.winter27 .dates button[aria-pressed=true] {color:white;background:var(--teal);border-color:var(--teal)}
+.winter27 .dates button[aria-pressed=true]::after {background:white}
+.winter27 .summary p {margin:0;font-weight:700;font-size:15px;color:var(--teal)}
+.winter27 .summary button {border:0;background:none;text-decoration:underline;text-underline-offset:4px;font-size:14px;min-height:44px;padding:0;white-space:nowrap}
+.winter27 .summary button:disabled {color:#5d6b74;text-decoration:none;cursor:default}
+.winter27 .sections {display:flex;align-items:center;flex-wrap:wrap;gap:0 22px;border-top:1px dashed var(--rule);padding-top:5px}
+.winter27 .sections a,.winter27 .bottom a,.winter27 .refs a {display:inline-flex;align-items:center;min-height:42px;font-size:14px;font-weight:700}
+.winter27 .sections a::before {content:"↓";color:var(--red);margin-right:5px}
+.winter27 #schedule h2,.winter27 .more h2 {margin:37px 0 0;padding:0 0 12px;color:var(--navy);font-size:27px;line-height:1.5;border-bottom:2px solid var(--navy)}
+.winter27 #schedule h2 span {color:var(--red);font:italic 23px Georgia,serif;margin-right:16px}
+.winter27 #schedule article {display:grid;grid-template-columns:20% minmax(0,1fr);padding:25px 0 20px;border-bottom:1px solid var(--rule);break-inside:avoid}
+.winter27 .when {display:flex;flex-direction:column;align-items:flex-start;gap:3px;padding-right:10px;color:var(--navy);font-weight:700;font-size:15px;font-variant-numeric:tabular-nums}
+.winter27 .when b {font-size:21px;line-height:1.5;color:var(--red)}
+.winter27 .when small {color:#635e5a;font-size:13px}
+.winter27 .what h3 {font-size:21px;line-height:1.5;color:var(--navy);margin:0 0 8px}
+.winter27 .what p {font-size:16px;line-height:1.85;margin:0 0 7px}
+.winter27 .what .place {color:#375365;font-size:15px;font-weight:600;margin-bottom:12px}
+.winter27 .place span {font-size:13px;letter-spacing:.03em;padding:3px 8px;background:#e2f1eb;color:#09584f;border-radius:3px;white-space:nowrap;margin-right:9px}
+.winter27 .what .fee {font-size:15px;color:#384957}
+.winter27 .refs {display:flex;flex-wrap:wrap;gap:0 24px}
+.winter27 .refs a {text-decoration:underline;text-underline-offset:4px;text-decoration-color:#82acbd;gap:6px}
+.winter27 .refs a:hover {text-decoration-color:currentColor}
+.winter27 .more {background:#edf4f2;border-radius:9px;margin:32px 0 16px;padding:22px}
+.winter27 .more h2 {font-size:22px;margin:0;padding:0 0 8px;border-bottom:1px solid #bdd5ce}
+.winter27 .more div {display:flex;gap:0 23px;flex-wrap:wrap;margin-top:7px}
+.winter27 .more a {padding:10px 0;display:block;font-size:15px;font-weight:bold}
+.winter27 .more a::after {content:" →"}
+.winter27 .credit {font-size:14px;color:#53616c}
+.winter27 .bottom {flex-wrap:wrap;border-top:1px solid var(--rule);padding-top:10px}
+@media (max-width:880px) {
+  .winter27 .dates {grid-template-columns:repeat(7,minmax(0,1fr))}
+  .winter27 .cover-copy {padding:16px 0 17px 7%}
+  .winter27 .cover h1 {margin:8px 0 10px}
+  .winter27 #schedule article {grid-template-columns:24% minmax(0,1fr)}
+}
+@media (max-width:700px) {
+  .winter27 .cover {display:flex;flex-direction:column-reverse}
+  .winter27 .cover-copy {width:100%;padding:15px 16px 17px}
+  .winter27 .cover img {height:auto}
+  .winter27 .cover-copy .edition {font-size:12px}
+  .winter27 .cover h1 {font-size:clamp(21px,6.2vw,31px);margin:4px 0 7px;letter-spacing:0}
+  .winter27 .cover h1 br {display:none}
+  .winter27 .cover-copy .range {font-size:16px}
+  .winter27 .crumbs {font-size:12px;margin:11px 0}
+  .winter27 #main .lead {font-size:15px;line-height:1.8;margin:14px 0 15px}
+  .winter27 #choose {padding:11px 11px 6px}
+  .winter27 .controls h2 {font-size:18px}
+  .winter27 .controls label {font-size:13px;gap:6px}
+  .winter27 .controls select {padding:0 7px}
+  .winter27 .dates {gap:4px;margin-top:10px}
+  .winter27 .dates button {font-size:clamp(12px,3.55vw,16px);min-height:54px;padding:6px 0;letter-spacing:-.04em}
+  .winter27 .dates span {font-size:12px}
+  .winter27 .summary p {font-size:14px}
+  .winter27 .sections {gap:0 14px}
+  .winter27 .sections a {font-size:13px}
+  .winter27 #schedule h2 {margin-top:29px;font-size:22px;padding-bottom:9px}
+  .winter27 #schedule h2 span {font-size:19px;margin-right:10px}
+  .winter27 #schedule article {display:block;padding:20px 0 14px}
+  .winter27 .when {flex-direction:row;flex-wrap:wrap;align-items:center;gap:3px 12px;margin-bottom:8px;padding:0}
+  .winter27 .when b {font-size:18px}
+  .winter27 .what h3 {font-size:19px}
+  .winter27 .what p {font-size:15.5px}
+  .winter27 .what .place {font-size:14px}
+  .winter27 .refs {gap:0 14px}
+  .winter27 .more {padding:16px}
+  .winter27 .more h2 {font-size:19px}
+}
+@media (max-width:360px){
+  body.winter27 main .wrap {padding:0 10px}
+  .winter27 .cover-copy {padding:12px}
+  .winter27 .cover h1 {font-size:20px}
+  .winter27 #choose {padding:9px 6px 5px}
+  .winter27 .dates {gap:3px}
+  .winter27 .controls h2 {font-size:16px}
+  .winter27 .sections {gap:0 9px}
+  .winter27 .dates :is(:nth-child(4),:nth-child(14)) span {font-size:11px}
+}
+@media print {
+  .winter27 #choose,.winter27 .bottom,.winter27 .more {display:none}
+  .winter27 #schedule h2 {break-after:avoid}
+}
