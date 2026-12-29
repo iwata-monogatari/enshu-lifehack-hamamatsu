@@ -78,11 +78,15 @@
   const firstTimes = new Map(cards.map(card => [card, card.querySelector('.when span').textContent]));
   const query = new URLSearchParams(location.search);
   const genres = [...scope.querySelectorAll('button[data-genre]')];
-  let genre = genres.find(b => b.dataset.genre === query.get('genre')) || genres[0];
-  // A programme may suit several outings. Count each article at most once.
+  // The original single-genre links and combinations use the same query key.
+  const requested = query.getAll('genre');
+  const selected = new Set(genres.map(b => b.dataset.genre).filter(key => key && requested.includes(key)));
+  const choices = () => genres.filter(b => selected.has(b.dataset.genre));
   function matchesOptions(card) {
-    return (!area.value || card.dataset.ward === area.value) &&
-      (!genre?.dataset.genre || card.dataset.genres.split(' ').includes(genre.dataset.genre));
+    if (area.value && card.dataset.ward !== area.value) return false;
+    const tags = card.dataset.genres.split(' ');
+    for (const key of selected) if (!tags.includes(key)) return false;
+    return true;
   }
   let day = buttons.find(btn => btn.dataset.date === query.get('date')) || null;
   area.value = [...area.options].find(o => o.value === query.get('area'))?.value || '';
@@ -100,8 +104,8 @@
       url.searchParams.set('area', area.value);
       label.push(area.value);
     }
-    if (genre?.dataset.genre) {
-      url.searchParams.set('genre', genre.dataset.genre);
+    for (const genre of choices()) {
+      url.searchParams.append('genre', genre.dataset.genre);
       label.push(genre.textContent);
     }
     if (url.search) url.hash = 'choose';
@@ -119,7 +123,7 @@
       relative = date === iso(jst()) ? 'today' : 'tomorrow';
       day = buttons.find(b => b.dataset.date === date);
       filter();
-    },genre?.dataset.genre ? 'この条件で' : area.value);
+    },selected.size ? 'この条件で' : area.value);
     scope.querySelector('.day-note').hidden = scope.querySelector('.near-days').hidden;
   }
 
@@ -130,7 +134,10 @@
       btn.setAttribute('aria-pressed', String(btn.dataset.quick === day?.dataset.date));
     }
     updateShare();
-    for (const btn of genres) btn.setAttribute('aria-pressed', String(btn === genre));
+    for (const btn of genres) {
+      const key = btn.dataset.genre;
+      btn.setAttribute('aria-pressed', String(key ? selected.has(key) : !selected.size));
+    }
     for (const btn of buttons) btn.setAttribute('aria-pressed', String(btn === day));
     const matches = cards.filter(card => {
       const ok = matchesOptions(card) &&
@@ -138,7 +145,7 @@
       card.hidden = !ok;
       return ok;
     });
-    const purpose = genre?.dataset.genre ? genre.textContent : '';
+    const purpose = choices().map(b => b.textContent).join('・');
     const filtered = !!(day || ward || purpose);
     scope.querySelector('.sections').hidden = filtered;
     scope.querySelector('.empty').hidden = matches.length !== 0;
@@ -184,8 +191,8 @@
   function showStatus() {
     const today = iso(jst());
     if (relative) {
-      const selected = iso(jst() + (relative === 'tomorrow' ? msDay : 0));
-      day = buttons.find(b => b.dataset.date === selected) || null;
+      const relativeDate = iso(jst() + (relative === 'tomorrow' ? msDay : 0));
+      day = buttons.find(b => b.dataset.date === relativeDate) || null;
     }
     const archived = today > buttons.at(-1).dataset.date;
     scope.querySelector('.archive').hidden = !archived;
@@ -206,7 +213,10 @@
   });
   area.addEventListener('change', () => { refreshShortcuts(); filter(); });
   for (const btn of genres) btn.addEventListener('click', () => {
-    genre = genre === btn ? genres[0] : btn;
+    const key = btn.dataset.genre;
+    if (!key) selected.clear();
+    else if (selected.has(key)) selected.delete(key);
+    else selected.add(key);
     refreshShortcuts();
     filter();
   });
@@ -214,7 +224,7 @@
     relative = false;
     day = null;
     area.value = '';
-    genre = genres[0];
+    selected.clear();
     refreshShortcuts();
     filter();
     buttons[0].focus({preventScroll:true});

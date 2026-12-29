@@ -1,0 +1,116 @@
+/* Weekend and holiday planning in the 2027 winter guides. */
+.winter27 .purpose-heading {
+  display:flex;align-items:center;gap:8px;justify-content:space-between;
+  margin-top:13px;border-top:1px dashed var(--rule);padding-top:5px;color:var(--navy);font-size:15px
+}
+.winter27 .purpose-heading small {font-size:13px;color:#496361;font-weight:500;margin-left:5px}
+.winter27 .purpose-heading button {
+  font-size:14px;border:0;background:none;padding:0;min-height:42px;text-underline-offset:4px;text-decoration:underline
+}
+.winter27 .purpose-heading [aria-pressed=true] {color:#586869;text-decoration:none}
+.winter27 .purposes {margin:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
+.winter27 .purposes button {padding-inline:3px;min-height:44px}
+.winter27 .purposes button[aria-pressed=true] {box-shadow:inset 0 0 0 2px #054541}
+.winter27 .filter-tip {color:#4f636a;font-size:13px;margin:9px 0 3px}
+.winter27 #matches {min-width:0}
+.winter27 #show-all {flex-shrink:0}
+.winter27 .winter-actions.with-spots {justify-content:flex-start}
+.winter27 .with-spots .line-send {margin-left:auto}
+.winter27 #main .with-spots .spot-link {color:#075851;border-color:#a3cac0;background:#ebf7f1}
+.winter27 .event-tags {display:flex;gap:5px;flex-wrap:wrap;margin:0 0 9px}
+.winter27 .event-tags span {padding:1px 8px;border-radius:5px;border:1px solid #d1dedb;font-size:13px;color:#28545c}
+.winter27 .what .trip-info {margin:13px 0 5px;border-radius:9px;background:#eef4f5;color:var(--navy)}
+.winter27 .trip-info summary {
+  display:flex;align-items:center;gap:5px 13px;position:relative;cursor:pointer;
+  list-style:none;min-height:48px;padding:9px 41px 9px 13px;line-height:1.6
+}
+.winter27 .trip-info summary::-webkit-details-marker {display:none}
+.winter27 .trip-info summary::after {
+  display:block;content:"";width:8px;height:8px;border:solid currentColor;border-width:0 2px 2px 0;
+  transform:rotate(45deg);position:absolute;right:17px;top:calc(50% - 7px)
+}
+.winter27 .trip-info[open] summary::after {transform:rotate(225deg);top:calc(50% - 2px)}
+.winter27 .trip-info summary>span {font-size:13px;color:#285666;flex-shrink:0}
+.winter27 .trip-info summary strong {font-size:15px;font-weight:700;text-wrap:balance;line-break:strict}
+.winter27 .trip-info[open] summary {border-bottom:1px solid #d4e1e1}
+.winter27 .trip-info p {margin:9px 14px 0;font-size:15px}
+.winter27 .trip-info .refs {padding:1px 14px 6px}
+.winter27 .what .restriction {background:#fff0e0}
+.winter27 .restriction summary :is(span,strong) {color:#902f1b}
+.winter27 .restriction-time,.winter27 .restriction-zone {display:inline-block}
+.winter27 .refs a {min-width:0;overflow-wrap:anywhere;text-wrap:balance}
+.spots27 .cover h1 {font-size:clamp(29px,4.15vw,43px)}
+.spots27 .cover-copy .range {font-family:inherit;font-size:17px}
+.spots27 .cover-copy .range strong {color:var(--red);font:700 27px Georgia,"Yu Mincho",serif}
+.spots27 #choose {
+  display:grid;grid-template-columns:1fr 1fr;gap:0 32px;border:0;background:none;padding:0;margin:0 0 20px;scroll-margin-top:14px
+}
+.spots27 #choose h2 {margin:0;font-size:19px}
+.spots27 #choose h2 a {display:flex;align-items:center;justify-content:space-between;padding:9px 15px;color:#fff;background:#934325;border-radius:8px 8px 0 0}
+.spots27 #choose div+div h2 a {background:#145955}
+.spots27 #choose div>a {display:grid;grid-template-columns:45% 1fr;align-items:center;gap:5px;padding:9px 12px;min-height:49px;border-bottom:1px solid #d9dfde}
+.spots27 #choose div>a span {color:#49606a;font-size:14px}
+.spots27 #choose div>a b {font-size:15px;color:#11445a}
+.spots27 #choose div>a:hover,.spots27 :is(.spot,.spot-group):target {background:#fff5de}
+.spots27 .spot-group {margin:38px 0 18px;scroll-margin-top:12px}
+.spots27 .spot-group h2 {margin:0;color:var(--navy);font:800 27px/1.6 "Yu Mincho","Hiragino Mincho ProN",serif;border-bottom:2px solid var(--navy);padding:4px 0 8px}
+.spots27 .spot-group>p {margin:13px 0 19px;line-height:1.8}
+.spots27 .spot-list {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}
+.spots27 .spot {background:white;display:flex;flex-direction:column;padding:22px;border-radius:12px;border:1px solid #d5dfdd;break-inside:avoid}
+.spots27 .spot:target {border-color:#b37427}
+.spots27 .spot header {display:flex;align-items:center;gap:15px}
+.spots27 .spot-num {font:italic 32px Georgia,serif;color:var(--red);border-right:1px solid #dce2e1;padding:0 11px 0 0}
+.spots27 #shrines .spot-num {color:var(--teal)}
+.spots27 .spot header p {margin:0;color:#4d6268;font-size:14px}
+.spots27 .spot h3 {margin:2px 0;color:var(--navy);font-size:21px;line-height:1.45;text-wrap:balance}
+.spots27 .spot p,.spots27 .spot dl {font-size:15.5px;line-height:1.8;margin:9px 0}
+.spots27 .spot p.focus {font-weight:bold;color:#8b391d;background:#fff2df;padding:6px 10px;border-radius:5px;margin:15px 0 0}
+.spots27 #shrines p.focus {color:#0c554a;background:#eaf5ef}
+.spots27 .spot dl {margin:3px 0 12px}
+.spots27 .spot dl div {display:grid;gap:8px;grid-template-columns:3.3em 1fr;padding:9px 0;border-top:1px dashed #d3e0de}
+.spots27 .spot dt {font-weight:700;color:#305764}
+.spots27 .spot dd {margin:0}
+.spots27 .spot .refs {gap:0 14px;margin-top:auto}
+.spots27 .index-return {display:inline-block;font-weight:bold;padding:13px 0}
+.spots27 .bottom {margin-top:15px}
+@media(max-width:880px){
+  .winter27 .purposes {grid-template-columns:repeat(3,minmax(0,1fr))}
+  .spots27 .spot-list,.spots27 #choose {gap:12px}
+  .spots27 #choose div>a {grid-template-columns:1fr;gap:0}
+  .spots27 .spot {padding:15px}
+  .spots27 .spot h3 {font-size:19px}
+  .spots27 .spot header {gap:9px}
+  .spots27 .spot-num {font-size:26px;padding-right:8px}
+}
+@media(max-width:740px){
+  .winter27 .with-spots {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+  .winter27 .with-spots .spot-link {grid-column:1/-1}
+  .winter27 .with-spots .line-send {margin-left:0}
+  .winter27 #main .with-spots a {font-size:14px;text-wrap:balance;text-align:center;padding:6px 4px}
+  .winter27 .trip-info summary {display:block}
+  .winter27 .trip-info summary span,.winter27 .trip-info summary strong {display:block}
+  .spots27 .spot-list {grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:700px){
+  .spots27 .cover h1 {font-size:clamp(19px,5.5vw,30px)}
+  .spots27 .cover .range strong {font-size:23px}
+  .spots27 .spot-group h2 {font-size:22px}
+  .spots27 .spot-group {margin-top:24px}
+  .spots27 #choose {grid-template-columns:1fr;gap:16px}
+  .spots27 #choose h2 {font-size:17px}
+  .spots27 #choose div>a {grid-template-columns:45% 1fr;gap:6px;padding:7px 6px}
+  .spots27 #choose div>a span {font-size:13px}
+  .spots27 #choose div>a b {font-size:14px}
+}
+@media(max-width:360px){
+  .winter27 #main .with-spots a {font-size:13px}
+  .spots27 .spot {padding:12px}
+  .spots27 .spot header p {font-size:13px}
+  .spots27 .spot dl div {grid-template-columns:3.1em 1fr}
+  .spots27 #choose div>a {grid-template-columns:44% 1fr}
+}
+@media print {
+  .spots27 #choose,.spots27 .index-return {display:none}
+  .spots27 .spot-list {display:block}
+  .winter27 .trip-info summary::after {display:none}
+}
