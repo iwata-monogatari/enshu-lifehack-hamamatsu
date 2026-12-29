@@ -77,6 +77,13 @@
   const reset = scope.querySelector('#show-all');
   const firstTimes = new Map(cards.map(card => [card, card.querySelector('.when span').textContent]));
   const query = new URLSearchParams(location.search);
+  const genres = [...scope.querySelectorAll('button[data-genre]')];
+  let genre = genres.find(b => b.dataset.genre === query.get('genre')) || genres[0];
+  // A programme may suit several outings. Count each article at most once.
+  function matchesOptions(card) {
+    return (!area.value || card.dataset.ward === area.value) &&
+      (!genre?.dataset.genre || card.dataset.genres.split(' ').includes(genre.dataset.genre));
+  }
   let day = buttons.find(btn => btn.dataset.date === query.get('date')) || null;
   area.value = [...area.options].find(o => o.value === query.get('area'))?.value || '';
   let relative = false;
@@ -93,22 +100,26 @@
       url.searchParams.set('area', area.value);
       label.push(area.value);
     }
-    if (day || area.value) url.hash = 'choose';
+    if (genre?.dataset.genre) {
+      url.searchParams.set('genre', genre.dataset.genre);
+      label.push(genre.textContent);
+    }
+    if (url.search) url.hash = 'choose';
     const dest = new URL(share.href);
     dest.searchParams.set('url',url.href);
     dest.searchParams.set('text',label.join('　'));
     share.href = dest.href;
-    share.textContent = day || area.value ? '絞り込み結果をLINEで送る' : '家族にLINEで送る';
+    share.textContent = url.search ? '絞り込み結果をLINEで送る' : '家族にLINEで送る';
     share.setAttribute('aria-label', label.join(' ') + 'をLINEで送る（新しい画面）');
   }
   function refreshShortcuts() {
-    const items = cards.filter(c => !area.value || c.dataset.ward === area.value)
+    const items = cards.filter(matchesOptions)
       .map(c => [c.id,c.dataset.short,c.dataset.days,Number(c.dataset.start)]);
     nearby(scope,items,buttons[0].dataset.date,buttons.at(-1).dataset.date, date => {
       relative = date === iso(jst()) ? 'today' : 'tomorrow';
       day = buttons.find(b => b.dataset.date === date);
       filter();
-    },area.value);
+    },genre?.dataset.genre ? 'この条件で' : area.value);
     scope.querySelector('.day-note').hidden = scope.querySelector('.near-days').hidden;
   }
 
@@ -119,18 +130,28 @@
       btn.setAttribute('aria-pressed', String(btn.dataset.quick === day?.dataset.date));
     }
     updateShare();
+    for (const btn of genres) btn.setAttribute('aria-pressed', String(btn === genre));
     for (const btn of buttons) btn.setAttribute('aria-pressed', String(btn === day));
     const matches = cards.filter(card => {
-      const ok = (!ward || ward === card.dataset.ward) &&
+      const ok = matchesOptions(card) &&
         (!day || card.dataset.days.split(' ').includes(day.dataset.day));
       card.hidden = !ok;
       return ok;
     });
-    const filtered = !!(day || ward);
+    const purpose = genre?.dataset.genre ? genre.textContent : '';
+    const filtered = !!(day || ward || purpose);
     scope.querySelector('.sections').hidden = filtered;
     scope.querySelector('.empty').hidden = matches.length !== 0;
-    scope.querySelector('#matches').textContent =
-      label + '・' + (ward || '全区') + '　' + matches.length + '件';
+    const result = scope.querySelector('#matches');
+    const where = label + '・' + (ward || '全区');
+    const count = '　' + matches.length + '件';
+    if (purpose) {
+      const summary = document.createElement('span');
+      summary.textContent = purpose + count;
+      result.replaceChildren(where, ' ', summary);
+    } else {
+      result.textContent = where + count;
+    }
     dayTitle.hidden = !day || !matches.length;
     dayTitle.textContent = day ? label + 'の予定' : '';
     for (const card of matches) {
@@ -184,10 +205,16 @@
     filter();
   });
   area.addEventListener('change', () => { refreshShortcuts(); filter(); });
+  for (const btn of genres) btn.addEventListener('click', () => {
+    genre = genre === btn ? genres[0] : btn;
+    refreshShortcuts();
+    filter();
+  });
   reset.addEventListener('click', () => {
     relative = false;
     day = null;
     area.value = '';
+    genre = genres[0];
     refreshShortcuts();
     filter();
     buttons[0].focus({preventScroll:true});

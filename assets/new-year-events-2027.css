@@ -44,6 +44,12 @@ body.winter27 main .wrap, body.winter27 header.site .wrap, body.winter27 .discla
 .winter27 .dates button:hover {border-color:var(--teal)}
 .winter27 .dates button[aria-pressed=true] {color:white;background:var(--teal);border-color:var(--teal)}
 .winter27 .dates button[aria-pressed=true]::after {background:white}
+.winter27 .purposes {display:flex;flex-wrap:wrap;gap:7px;margin:15px 0 2px}
+.winter27 .purposes button {border:1px solid #b3c8c5;color:#174748;background:white;border-radius:24px;min-height:42px;padding:5px 16px;font-size:14px;font-weight:650;line-height:1.4}
+.winter27 .purposes button:hover {border-color:var(--teal)}
+.winter27 .purposes [aria-pressed=true] {color:white;background:var(--teal);border-color:var(--teal)}
+.winter27 .purposes button:focus-visible {outline:3px solid #ad461e;outline-offset:2px}
+.winter27 .summary #matches span {display:inline-block}
 .winter27 .summary p {margin:0;font-weight:700;font-size:15px;color:var(--teal)}
 .winter27 .summary button {border:0;background:none;text-decoration:underline;text-underline-offset:4px;font-size:14px;min-height:44px;padding:0;white-space:nowrap}
 .winter27 .summary button:disabled {color:#5d6b74;text-decoration:none;cursor:default}
@@ -72,6 +78,8 @@ body.winter27 main .wrap, body.winter27 header.site .wrap, body.winter27 .discla
 .winter27 .credit {font-size:14px;color:#53616c}
 .winter27 .bottom {flex-wrap:wrap;border-top:1px solid var(--rule);padding-top:10px}
 @media (max-width:880px) {
+  .winter27 .purposes {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+  .winter27 .purposes button {padding-inline:2px}
   .winter27 .dates {grid-template-columns:repeat(7,minmax(0,1fr))}
   .winter27 .cover-copy {padding:16px 0 17px 7%}
   .winter27 .cover h1 {margin:8px 0 10px}
@@ -110,6 +118,8 @@ body.winter27 main .wrap, body.winter27 header.site .wrap, body.winter27 .discla
   .winter27 .more h2 {font-size:19px}
 }
 @media (max-width:360px){
+  .winter27 .purposes {gap:5px}
+  .winter27 .purposes button {font-size:13px}
   body.winter27 main .wrap {padding:0 10px}
   .winter27 .cover-copy {padding:12px}
   .winter27 .cover h1 {font-size:20px}
