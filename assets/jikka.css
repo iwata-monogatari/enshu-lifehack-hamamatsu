@@ -38,6 +38,7 @@ body.jikka {
 .jikka #main progress::-webkit-progress-value{background:var(--pine)}
 .jikka #main progress::-moz-progress-bar{background:var(--pine)}
 .jikka #main :is(#result h3,.readnext a,.offer small,.offer h2){text-wrap:balance}
+.jikka #main .offer>small{display:block;word-break:keep-all}
 .jikka #main a[href^="tel:"]{white-space:nowrap}
 .jikka #main #result a{display:block;padding:7px 0}
 .jikka #main .sub{margin:26px 0 4px;padding-bottom:10px;border-bottom:2px solid var(--pine)}
