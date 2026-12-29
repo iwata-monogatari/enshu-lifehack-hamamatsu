@@ -8,6 +8,7 @@ from guide_photos import with_guide_photo
 from page_extras import finish, family_service
 from photo_referrals import HOME_PHOTOS, VISIT_PHOTOS, photo_links
 from share_metadata import share_metadata
+import winter_2027
 R=Path(__file__).resolve().parent.parent
 H=json.loads((R/'data/guide-hubs.json').read_text(encoding='utf-8'))
 T=json.loads((R/'data/topics_master.json').read_text(encoding='utf-8'))
@@ -30,7 +31,7 @@ def layout(path,title,description,body,home=False):
 <link rel="canonical" href="{SITE}{path}"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
 {share_metadata(SITE,path,title+' | 浜松ライフハック',description)}
 <!-- PART:head-css:START --><link rel="stylesheet" href="/assets/site.css?v=20260705a"><!-- PART:head-css:END -->
-<link rel="stylesheet" href="/assets/resident-guide.css?v=20261212"></head><body class="hub {'home' if home else 'guide-body'}">
+<link rel="stylesheet" href="/assets/resident-guide.css?v=20261212">{winter_2027.ASSETS if home else ''}</head><body class="hub {'home' if home else 'guide-body'}">
 <a href="#main" class="skip-link">本文へ移動</a><!-- PART:header:START -->{header}<!-- PART:header:END -->
 <div class="notice"><div class="wrap">浜松市の非公式ガイドです。申請は各公式窓口へ。</div></div>
 <main id="main"><div class="wrap">{body}
@@ -99,6 +100,7 @@ home=f'''<section class="city-hero" aria-labelledby="city-title">
 <figure class="home-hero-photo"><a href="https://hamamatsualb.atawi.link/features/hamamatsu-castle/?utm_source=hamamatsu_lifehack&amp;utm_medium=referral&amp;utm_campaign=local_gallery&amp;utm_content=castle_hero" data-track-click="home_photo_castle_hero" aria-label="浜松懐かし写真館で浜松城の昔の写真を見る"><img src="/assets/hamamatsu-castle-hero.webp" width="720" height="480" fetchpriority="high" decoding="async" alt="青空の下、石垣の上に建つ浜松城の天守と天守門"></a><figcaption><span>浜松城（中央区元城町）</span><a href="https://commons.wikimedia.org/wiki/File:Hamamatsu_Castle,_enkei-3.jpg">撮影 Saigen Jiro（CC0）</a></figcaption></figure>
 </section>
 <div class="result-area"><button type="button" class="search-clear" hidden>検索をクリア</button><div id="search-results" class="search-results" aria-live="polite" aria-atomic="false"></div></div>
+{winter_2027.banner()}
 <nav class="fast-links" aria-label="すぐに調べる">
 <!-- KC-BANNER:START --><a href="/kurashi-calendar/" aria-label="ごみ・暮らしカレンダー"><span aria-hidden="true">🗓️</span>暮らしカレンダー</a><!-- KC-BANNER:END -->
 <a href="#urgent"><span aria-hidden="true">🚑</span>救急・防災</a>

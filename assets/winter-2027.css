@@ -1,0 +1,131 @@
+/* 年末年始特集と、トップの期間限定案内に限定 */
+#winter-feature {
+  display:flex;align-items:stretch;gap:14px;margin:18px 0;
+  border:1px solid #dfcead;border-radius:14px;background:#fff6e5;overflow:hidden;
+  --navy:#153649;--teal:#096961;
+}
+#winter-feature[hidden],#winter-feature [hidden]{display:none!important}
+#winter-feature a {text-decoration:none}
+#winter-feature .season-heading {
+  display:flex;align-items:center;gap:16px;flex:1 1 auto;color:var(--navy);min-width:0
+}
+#winter-feature .season-heading img {
+  width:clamp(145px,16vw,198px);height:100%;object-fit:cover;align-self:stretch
+}
+#winter-feature .season-heading small {display:block;color:#913c23;font-size:13px;font-weight:700}
+#winter-feature .season-heading strong {display:block;font:800 21px/1.6 "Yu Mincho","Hiragino Mincho ProN",serif}
+#winter-feature .season-heading > span {padding-block:8px}
+#winter-feature .near-days {margin:11px 0;flex:1 1 380px;max-width:476px}
+#winter-feature a:focus-visible {outline:3px solid #00649b;outline-offset:-3px}
+#winter-feature .hours-link {color:#143e53;align-self:center;padding:10px 15px 10px 3px;font-size:15px;font-weight:700}
+#winter-feature a:hover strong,#winter-feature .hours-link:hover {text-decoration:underline;text-underline-offset:4px}
+#winter-feature .near-days,.winter27 .near-days {
+  display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:8px;min-width:0
+}
+.winter27 .near-days {margin:13px 0}
+#winter-feature .near-days a,.winter27 .near-days button {
+  min-width:0;border:1px solid #c8d9d6;background:white;color:var(--navy);
+  display:flex;flex-direction:column;justify-content:center;text-align:left;
+  gap:3px;padding:9px 12px;border-radius:8px;line-height:1.55;
+}
+#winter-feature .near-days strong,.winter27 .near-days strong {font-size:15px;color:var(--teal)}
+#winter-feature .near-days span,.winter27 .near-days span {font-size:13px;font-weight:500;overflow-wrap:anywhere;text-wrap:balance;line-break:strict}
+#winter-feature .near-days a:hover,.winter27 .near-days button:hover {background:#edf7f4;border-color:var(--teal)}
+.winter27 .near-days button[aria-pressed=true] {box-shadow:inset 0 0 0 1px var(--teal);background:#e7f6ef;border-color:var(--teal)}
+.winter27 #main .day-note,.hours27 #main #hours-result {color:#526570;font-size:13px;margin:0 0 9px}
+.winter27 .winter-actions,.winter27 .map-actions {
+  display:flex;gap:8px;flex-wrap:wrap;align-items:center
+}
+.winter27 .winter-actions {margin:0 0 16px;justify-content:space-between}
+.winter27 .map-actions {margin-top:6px}
+.winter27 #main .map-actions a,.winter27 #main .winter-actions a {
+  min-height:44px;padding:7px 13px;border:1px solid #b5cbd2;background:#f4f9fb;border-radius:8px;
+  font-size:14px;font-weight:bold;display:inline-flex;align-items:center;justify-content:center;gap:5px;color:#12516c
+}
+.winter27 #main a.line-send {color:#fff;background:#08753f;border-color:#08753f}
+.winter27 #main a.line-send:hover {background:#065932}
+.winter27 #main .winter-actions .hours-link {background:#fff5df;color:#804419;border-color:#dbc59f}
+.winter27 .ride {margin:4px 0 9px;padding:11px;border-radius:9px;background:#edf3f4;color:#274756;font-size:14px}
+.winter27 #schedule article:target {background:#fff8e6;box-shadow:0 0 0 8px #fff8e6}
+.hours27 .hours-top {display:grid;grid-template-columns:1.1fr 1fr;background:#fcf0d7;border-radius:12px;overflow:hidden;align-items:center}
+.hours27 .hours-top div {padding:20px 8%}
+.hours27 #main .hours-top p {font-size:16px;font-weight:700;color:var(--red);margin-bottom:6px}
+.hours27 .hours-top h1 {font:800 clamp(30px,4vw,44px)/1.36 "Yu Mincho","Hiragino Mincho ProN",serif;color:var(--navy);margin:0}
+.hours27 .hours-top img {width:100%;height:100%;object-fit:cover}
+.hours27 #choose h2 {font-size:20px;margin:0;color:var(--navy)}
+.hours27 .hours-dates {display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:7px;margin:12px 0}
+.hours27 .hours-dates button {
+  background:#f9fbfb;color:var(--navy);border:1px solid #b6cacf;border-radius:7px;padding:5px 0;min-height:50px;
+  font-size:16px;font-weight:bold;line-height:1.4
+}
+.hours27 .hours-dates button span {font-size:13px;margin-left:7px;font-weight:500}
+.hours27 .hours-dates button:hover {border-color:var(--teal)}
+.hours27 .hours-dates button[aria-current] {border-bottom:3px solid var(--teal)}
+.hours27 .hours-dates button[aria-pressed=true] {background:var(--teal);color:#fff;border-color:var(--teal)}
+.hours27 .hours-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-bottom:24px}
+.hours27 .hours-grid h2,.hours27 .hours-grid .intro {grid-column:1/-1}
+.hours27 .hours-grid h2 {margin:24px 0 0;border-bottom:2px solid var(--navy);color:var(--navy);padding:0 0 9px;font:800 25px/1.5 "Yu Mincho","Hiragino Mincho ProN",serif}
+.hours27 .hours-grid article {border:1px solid var(--rule);border-radius:10px;background:white;padding:19px;display:flex;flex-direction:column;break-inside:avoid}
+.hours27 .hours-grid h3 {font-size:18px;line-height:1.6;color:var(--navy);margin:0}
+.hours27 .hours-grid dl {margin:11px 0}
+.hours27 .hours-grid dl div {display:flex;gap:14px;align-items:baseline;padding:6px 10px;border-bottom:1px solid white;background:#eef6f4}
+.hours27 .hours-grid dt {font-size:14px;min-width:6.2em;color:#254653}
+.hours27 .hours-grid dd {font-weight:bold;margin:0;color:#09594e;font-size:16px}
+.hours27 .hours-grid .closed {background:#fff3eb}
+.hours27 .hours-grid .closed dd {color:var(--red)}
+.hours27 .hours-grid p {font-size:15px;margin:0 0 8px;line-height:1.8}
+.hours27 .hour-refs {margin-top:auto;display:flex;gap:0 18px;flex-wrap:wrap}
+.hours27 .hour-refs a {font-size:14px;min-height:42px;text-decoration:underline;text-underline-offset:4px;font-weight:bold;display:inline-flex;align-items:center}
+@media (max-width:1040px) {
+  #winter-feature {flex-wrap:wrap;gap:0 10px}
+  #winter-feature .season-heading {flex-grow:0}
+  #winter-feature .near-days {max-width:none;margin-right:10px}
+  #winter-feature .season-heading img {width:145px}
+  #winter-feature .season-heading strong {font-size:19px}
+  #winter-feature .hours-link {text-align:center;flex:1 1 100%;padding:9px 8px;border-top:1px solid #e0d2b9}
+}
+@media (max-width:780px) {
+  #winter-feature {display:grid;grid-template-columns:1fr;gap:0;margin-block:14px}
+  #winter-feature .season-heading {gap:12px}
+  #winter-feature .season-heading img {width:38%;max-height:96px}
+  #winter-feature .near-days {margin:8px 9px;gap:6px}
+  #winter-feature .hours-link {padding:9px}
+  #winter-feature .near-days a,.winter27 .near-days button {padding:7px 9px;gap:2px}
+  #winter-feature .near-days strong,.winter27 .near-days strong {font-size:14px}
+  #winter-feature .near-days span,.winter27 .near-days span {font-size:12px}
+  .hours27 .hours-grid {grid-template-columns:minmax(0,1fr);gap:11px}
+  .hours27 .hours-grid article {padding:16px}
+  .hours27 .hours-dates button span {display:block;margin:0}
+  .hours27 .hours-dates {gap:4px}
+  .hours27 .hours-top div {padding:14px 7%}
+}
+@media(max-width:620px) {
+  .hours27 .hours-top {grid-template-columns:1fr}
+  .hours27 .hours-top img {grid-row:1;height:auto}
+  .hours27 .hours-top div {padding:12px 15px}
+  .hours27 .hours-top h1 {font-size:clamp(19px,5.45vw,29px)}
+  .hours27 .hours-top h1 br {display:none}
+  .hours27 #main .hours-top p {font-size:13px}
+  .hours27 .hours-dates button {font-size:clamp(12px,3.45vw,15px)}
+  .hours27 .hours-dates button:first-child {font-size:12px}
+  .hours27 .hours-grid h2 {font-size:22px}
+  .winter27 .winter-actions {display:grid;grid-template-columns:1fr 1fr;gap:6px}
+  .winter27 #main .winter-actions a {padding:7px 5px;font-size:13px;text-align:center;min-height:48px;line-height:1.4;text-wrap:balance}
+  .winter27 .map-actions {gap:6px}
+  .winter27 #main .map-actions a {padding:7px 10px;gap:3px;font-size:13px}
+}
+@media(max-width:410px) {
+  #winter-feature .season-heading {gap:8px}
+  #winter-feature .season-heading img {width:34%}
+  #winter-feature .season-heading strong {font-size:clamp(16px,4.95vw,19px)}
+  #winter-feature .season-heading small {font-size:12px}
+  #winter-feature .near-days strong,.winter27 .near-days strong {font-size:clamp(12px,3.45vw,14px);letter-spacing:-.02em}
+  .winter27 .near-days {gap:5px}
+  .winter27 .near-days button {padding:6px}
+  .hours27 .hours-grid dl div {gap:6px;padding:7px}
+  .hours27 .hours-grid dt {font-size:13px;min-width:6em}
+  .hours27 .hours-grid dd {font-size:15px}
+}
+@media print {
+  #winter-feature,.winter27 .map-actions,.winter27 .winter-actions,.winter27 .near-days {display:none!important}
+}

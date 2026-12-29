@@ -33,5 +33,6 @@
   {"query":"保育園 二次受付","expectedHrefIncludesAny":["/life/family-grow/nursery-childcare/"],"first":true},
   {"query":"天竜区 ごみ","expectedHrefIncludesAny":["/kurashi-calendar/"],"first":true},
   {"query":"天文台まつり","expectedHrefIncludesAny":["/discover/hamamatsu-observatory-festival-2026/"],"first":true},
-  {"query":"年末年始 イベント","expectedHrefIncludesAny":["/life/play-out/new-year-events-2027/"],"first":true}
+  {"query":"年末年始 イベント","expectedHrefIncludesAny":["/life/play-out/new-year-events-2027/"],"first":true},
+  {"query":"年末年始 営業時間","expectedHrefIncludesAny":["/life/play-out/new-year-hours-2027/"],"first":true}
 ]
