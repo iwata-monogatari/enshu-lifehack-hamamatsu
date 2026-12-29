@@ -9334,5 +9334,92 @@
   "render_mode": "manual",
   "facts": {},
   "ai_notes": "特集HTMLが原本。初日の出4か所と市内3区の初詣4社。元日の時刻・駐車案内を当年の出典から確認。次の年に日付だけを繰り上げない。"
+ },
+ {
+  "href": "/life/housing/jikka-checklist/",
+  "icon": "📋",
+  "title": "お正月に実家へ帰ったら確認したい10項目",
+  "category": "家・住まい",
+  "synonyms": [
+   "帰省 実家 チェック",
+   "正月 実家 チェック",
+   "帰省時の確認",
+   "実家 チェックリスト",
+   "正月に実家へ帰ったら",
+   "実家の点検",
+   "実家 10項目",
+   "実家 雨漏り"
+  ],
+  "label": "お正月に実家へ帰ったら確認したい10項目",
+  "status": "ai-checked",
+  "ai_checked_date": "2026-12-29",
+  "render_mode": "manual",
+  "facts": {},
+  "ai_notes": "実家ガイド。HTML原本とassets/jikka.js・jikka.cssを維持。公的窓口と運営会社の任意相談は別に案内。料金・期限は更新時に一次資料を再確認。"
+ },
+ {
+  "href": "/life/housing/jikka-inheritance/",
+  "icon": "🍵",
+  "title": "親が元気なうちに話しておきたい実家の相続",
+  "category": "家・住まい",
+  "synonyms": [
+   "親が元気なうちに 相続",
+   "実家の相続",
+   "親 相続 話し合い",
+   "生前 実家",
+   "相続の切り出し方",
+   "親の家 名義",
+   "実家の遺言"
+  ],
+  "label": "親が元気なうちに話しておきたい実家の相続",
+  "status": "ai-checked",
+  "ai_checked_date": "2026-12-29",
+  "render_mode": "manual",
+  "facts": {},
+  "ai_notes": "実家ガイド。HTML原本とassets/jikka.js・jikka.cssを維持。公的窓口と運営会社の任意相談は別に案内。料金・期限は更新時に一次資料を再確認。"
+ },
+ {
+  "href": "/life/housing/akiya-costs/",
+  "icon": "🧮",
+  "title": "浜松市の空き家管理・売却・解体にかかる費用",
+  "category": "家・住まい",
+  "synonyms": [
+   "空き家 費用",
+   "空き家 管理費",
+   "空き家 維持費",
+   "空き家 解体費用",
+   "空き家 売却費用",
+   "空き家の見守り料金",
+   "仲介手数料",
+   "実家の維持費",
+   "解体 費用 浜松"
+  ],
+  "label": "浜松市の空き家管理・売却・解体にかかる費用",
+  "status": "ai-checked",
+  "ai_checked_date": "2026-12-29",
+  "render_mode": "manual",
+  "facts": {},
+  "ai_notes": "実家ガイド。HTML原本とassets/jikka.js・jikka.cssを維持。公的窓口と運営会社の任意相談は別に案内。料金・期限は更新時に一次資料を再確認。"
+ },
+ {
+  "href": "/life/housing/jikka-decision/",
+  "icon": "🏡",
+  "title": "実家を残す？ 売る？5問の簡易診断",
+  "category": "家・住まい",
+  "synonyms": [
+   "実家 診断",
+   "実家を残すか売るか",
+   "実家の簡易診断",
+   "実家 売るか迷う",
+   "実家 どうする",
+   "空き家 診断",
+   "実家を売るか残すか"
+  ],
+  "label": "実家を残す？ 売る？5問の簡易診断",
+  "status": "ai-checked",
+  "ai_checked_date": "2026-12-29",
+  "render_mode": "manual",
+  "facts": {},
+  "ai_notes": "実家ガイド。HTML原本とassets/jikka.js・jikka.cssを維持。公的窓口と運営会社の任意相談は別に案内。料金・期限は更新時に一次資料を再確認。"
  }
 ]

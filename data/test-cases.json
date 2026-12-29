@@ -37,5 +37,9 @@
   {"query":"年末年始 営業時間","expectedHrefIncludesAny":["/life/play-out/new-year-hours-2027/"],"first":true},
   {"query":"初日の出 初詣","expectedHrefIncludesAny":["/life/play-out/hatsuhinode-hatsumode-2027/"],"first":true},
   {"query":"年末年始 屋内","expectedHrefIncludesAny":["/life/play-out/new-year-events-2027/"],"first":true},
-  {"query":"出初式 交通規制","expectedHrefIncludesAny":["/life/play-out/new-year-events-2027/"],"first":true}
+  {"query":"出初式 交通規制","expectedHrefIncludesAny":["/life/play-out/new-year-events-2027/"],"first":true},
+  {"query":"帰省 実家 チェック","expectedHrefIncludesAny":["/life/housing/jikka-checklist/"],"first":true},
+  {"query":"親が元気なうちに 相続","expectedHrefIncludesAny":["/life/housing/jikka-inheritance/"],"first":true},
+  {"query":"空き家 費用","expectedHrefIncludesAny":["/life/housing/akiya-costs/"],"first":true},
+  {"query":"実家 診断","expectedHrefIncludesAny":["/life/housing/jikka-decision/"],"first":true}
 ]

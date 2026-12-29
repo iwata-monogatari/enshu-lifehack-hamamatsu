@@ -1,0 +1,114 @@
+/* 浜松の実家ガイド */
+body.jikka {
+  --pine:#195747; --deep:#183e37; --lime:#eaf3eb; --wood:#98411f; --sand:#fcf2e0; --edge:#d6dfd7;
+  background:#f8f7f1; color:#273834;
+}
+.j-skip{position:absolute;top:-90px;padding:10px;background:white;z-index:4}
+.j-skip:focus{top:0}
+.jikka #main{max-width:1020px;padding:14px 20px 40px;line-height:1.8;overflow-wrap:anywhere}
+.jikka #main [hidden]{display:none!important}
+.jikka #main :is(a,button,summary,input,[tabindex]):focus-visible{outline:3px solid #bf601c;outline-offset:3px}
+.jikka #main a{text-decoration:underline;text-underline-offset:3px}
+.jikka #main .trail{font-size:14px;color:#586a62;margin-bottom:14px}
+.jikka #main h1,.jikka #main h2,.jikka #main h3{color:var(--deep);font-weight:800;line-height:1.48;letter-spacing:.015em}
+.jikka #main h1{font-size:clamp(24px,3.12vw,32px);margin:8px 0 12px;line-height:1.4;word-break:keep-all;overflow-wrap:anywhere;text-wrap:balance}
+.jikka #main h2{margin:0 0 12px;font-size:clamp(20px,2.5vw,25px);text-wrap:pretty}
+.jikka #main h3{font-size:18px;margin:16px 0 5px}
+.jikka #main p:last-child{margin-bottom:0}
+.jikka #main .intro{display:grid;grid-template-columns:1fr 1fr;background:var(--sand);border-radius:20px;overflow:hidden;align-items:stretch}
+.intro>div{align-self:center;padding:clamp(20px,3vw,34px)}
+.jikka #main .intro p{color:#30483e;font-size:16px}
+.jikka .intro img{display:block;width:100%;height:100%;object-fit:cover;object-position:72% center;min-width:0}
+.jikka #main :is(.intro,.offer,.sum)>div>small,.jikka #main :is(.offer,.sum)>small{color:var(--wood);font-weight:bold;font-size:14px;letter-spacing:.045em}
+.jikka #main .tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:16px 0 24px}
+.jikka #main .tabs a{background:#fff;text-decoration:none;color:var(--pine);text-align:center;padding:11px 1px;border:1px solid var(--edge);border-radius:10px;font-weight:700}
+.jikka #main .tabs a small{margin-right:.65em;font-size:13px;font-variant-numeric:tabular-nums}
+.jikka #main .tabs [aria-current]{color:#fff;background:var(--pine);border-color:var(--pine)}
+.jikka #main .tabs a:hover{box-shadow:inset 0 0 0 2px var(--pine);text-decoration:underline}
+.jikka #main :is(.sheet,.offer,.readnext){border:1px solid var(--edge);background:white;border-radius:18px;padding:clamp(20px,3.7vw,38px);margin:0 auto 22px}
+.jikka #main .fine{font-size:14px;color:#49605a;margin-top:12px}
+.jikka #main :is(button,.primary){appearance:none;border:1px solid var(--pine);border-radius:9px;font:inherit;font-weight:bold;line-height:1.55;color:var(--pine);padding:10px 15px;background:white;cursor:pointer;min-height:45px;text-decoration:none}
+.jikka #main .primary{background:var(--pine);color:white;padding:13px 21px}
+.jikka #main :is(button,.primary):hover{text-decoration:underline}
+.jikka #main .primary:hover{background:var(--deep)}
+.jikka #main :is(.counter,.actions){display:flex;align-items:center;flex-wrap:wrap;gap:10px 14px;margin:18px 0}
+.jikka #main .counter>div{flex:auto;min-width:160px}
+.jikka #main progress{appearance:none;display:block;width:100%;height:9px;border:0;margin:8px 0;border-radius:6px;background:#dce8e0;overflow:hidden}
+.jikka #main progress::-webkit-progress-bar{background:#dce8e0}
+.jikka #main progress::-webkit-progress-value{background:var(--pine)}
+.jikka #main progress::-moz-progress-bar{background:var(--pine)}
+.jikka #main :is(#result h3,.readnext a,.offer small,.offer h2){text-wrap:balance}
+.jikka #main a[href^="tel:"]{white-space:nowrap}
+.jikka #main #result a{display:block;padding:7px 0}
+.jikka #main .sub{margin:26px 0 4px;padding-bottom:10px;border-bottom:2px solid var(--pine)}
+.jikka #main label{display:flex;gap:14px;align-items:flex-start;cursor:pointer}
+.jikka #main input{font:inherit;accent-color:var(--pine);cursor:pointer}
+.jikka #main input:is([type=checkbox],[type=radio]){flex:none;height:21px;width:21px;margin:4px 0 0}
+.jikka #main .item{border-bottom:1px solid var(--edge);padding:17px 9px}
+.jikka #main .item span span{display:block;margin-top:4px;font-size:15px;color:#445953}
+.jikka #main label:has(:checked){background:var(--lime);color:var(--pine)}
+.jikka #main .paper{display:none}
+.jikka #main details{border-bottom:1px solid var(--edge);padding:14px 0}
+.jikka #main summary{font-size:17px;cursor:pointer;font-weight:bold;color:var(--pine);padding:6px 0}
+.jikka #main .quote,.jikka #main .notice{border-left:4px solid #c47539;padding:16px 20px;background:var(--sand);margin:12px 0}
+.jikka #main .quote{font-size:18px;font-weight:bold;color:#753519}
+.jikka #main .compare{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0}
+.jikka #main .compare>div{padding:18px;border-top:4px solid var(--pine);background:#f1f6f1;display:flex;flex-direction:column}
+.jikka #main .compare h3{margin:0 0 5px;font-size:17px}
+.jikka #main .compare b{font-size:clamp(19px,2.3vw,24px);color:var(--wood)}
+.jikka #main .compare small{margin:0 0 14px}
+.jikka #main .compare a{margin-top:auto;font-size:15px}
+.jikka #main .amounts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 18px}
+.jikka #main .amounts label{display:block;font-weight:bold;cursor:text}
+.jikka #main .amounts span{display:flex;align-items:center;gap:9px;margin-top:6px}
+.jikka #main .amounts input{min-width:0;flex:1;width:100%;border:1px solid #758c7f;border-radius:7px;padding:9px 13px;cursor:text;text-align:right}
+.jikka #main input[aria-invalid=true]{border:2px solid #af2727;background:#fff4f1}
+.jikka #main .sum{background:var(--lime);padding:20px;border-radius:12px;color:var(--deep)}
+.jikka #main .sum b,.jikka #main #result h3{display:block;font-size:21px;margin:0 0 6px}
+.jikka #main fieldset{min-width:0;margin:20px 0 0;padding:0 0 10px;border:0}
+.jikka #main legend{font-weight:bold;font-size:18px;margin-bottom:5px;color:var(--deep);padding:0}
+.jikka #main fieldset label{border:1px solid var(--edge);border-radius:8px;padding:10px 14px;margin:7px 0;gap:11px}
+.jikka #main fieldset label:has(:checked){border-color:var(--pine);font-weight:bold}
+.jikka #main fieldset label:hover{border-color:var(--pine)}
+.jikka #main #error{color:#af2727}
+.jikka #main .offer{background:var(--sand);border-color:#ead1af}
+.jikka #main .offer h2{margin-top:10px}
+.jikka #main .readnext a{display:block;padding:9px 0;border-top:1px solid var(--edge)}
+@media(max-width:760px){
+  .jikka #main{padding:12px 14px 32px}
+  .jikka #main .intro{display:flex;flex-direction:column-reverse}
+  .jikka #main .intro img{height:clamp(138px,39vw,218px);object-position:center 58%}
+  .jikka #main .intro>div{padding:16px 19px 19px}
+  .jikka #main .intro p{font-size:15px}
+  .jikka #main h1{font-size:clamp(20px,6.22vw,26px);word-break:normal;margin:5px 0 8px}
+  .jikka #main .compare{grid-template-columns:1fr}
+  .jikka #main .compare b{font-size:22px}
+  .jikka #main .compare small{margin:0 0 5px}
+  .jikka #main .counter>div{flex-basis:100%}
+  .jikka #main :is(.sheet,.offer,.readnext){padding:19px 16px;border-radius:14px;margin-bottom:15px}
+  .jikka #main .item{padding:14px 1px;gap:10px}
+  .jikka #main .actions{gap:12px}
+  .jikka #main .offer .actions a{width:100%;text-align:center}
+  .jikka #main :is(button,.primary){padding:10px;font-size:15px}
+}
+@media(max-width:610px){
+  .jikka #main .tabs{grid-template-columns:1fr 1fr;margin:12px 0 18px}
+  .jikka #main .tabs a{font-size:15px;padding:9px 0}
+  .jikka #main .tabs a small{margin-right:.4em}
+  .jikka #main .amounts{grid-template-columns:1fr}
+}
+@media print{
+  @page{margin:12mm}
+  body.jikka{background:white}
+  .jikka body,.jikka #main{font-size:10pt;line-height:1.45;padding:0}
+  .jikka> :not(main),.jikka #main :is(nav,aside,img,.fine,.public,button,progress){display:none!important}
+  .jikka #main .intro,.jikka #main .intro>div,.jikka #main .sheet{display:block;background:none;padding:0;border:0;margin:0 0 6pt}
+  .jikka #main :is(.intro p,.intro small){display:none}
+  .jikka #main h1{font-size:17pt}
+  .jikka #main h2{font-size:13pt;margin-bottom:3pt}
+  .jikka #main .sub{margin:5pt 0 0;padding-bottom:2pt;font-size:11pt}
+  .jikka #main .item{break-inside:avoid;padding:4pt 0;gap:6pt}
+  .jikka #main .item span span{font-size:9pt;line-height:1.35;margin:0}
+  .jikka #main .counter{margin:2pt 0}
+  .jikka #main .paper{display:block;border-bottom:1px solid gray;padding-bottom:1cm}
+}

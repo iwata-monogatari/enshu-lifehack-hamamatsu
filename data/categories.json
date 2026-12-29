@@ -136,7 +136,7 @@
    "id": "housing",
    "emoji": "🏠",
    "title": "家・住まい",
-   "description": "住宅・空き家・固定資産税（10項目）",
+   "description": "住宅・空き家・固定資産税（14項目）",
    "url": "https://hamamatsu.enshu-lifehack.com/life/housing/",
    "items": [
     {
@@ -188,6 +188,26 @@
      "id": "vacant-house",
      "label": "空き家の管理・解体補助金",
      "url": "https://hamamatsu.enshu-lifehack.com/life/housing/vacant-house/"
+    },
+    {
+     "id": "jikka-checklist",
+     "label": "お正月に実家へ帰ったら確認したい10項目",
+     "url": "https://hamamatsu.enshu-lifehack.com/life/housing/jikka-checklist/"
+    },
+    {
+     "id": "jikka-inheritance",
+     "label": "親が元気なうちに話しておきたい実家の相続",
+     "url": "https://hamamatsu.enshu-lifehack.com/life/housing/jikka-inheritance/"
+    },
+    {
+     "id": "akiya-costs",
+     "label": "浜松市の空き家管理・売却・解体にかかる費用",
+     "url": "https://hamamatsu.enshu-lifehack.com/life/housing/akiya-costs/"
+    },
+    {
+     "id": "jikka-decision",
+     "label": "実家を残す？ 売る？5問の簡易診断",
+     "url": "https://hamamatsu.enshu-lifehack.com/life/housing/jikka-decision/"
     }
    ]
   },

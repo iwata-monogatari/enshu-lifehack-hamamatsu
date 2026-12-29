@@ -88,7 +88,7 @@ common=[
  ('work-life/national-health-insurance-tax','国民健康保険料','計算方法と軽減','💴'),
  ('start-living/water-start-stop-fees','水道の手続き','開始・中止と連絡先','🚰')
 ]
-checks=[('start-living/moved-in','引っ越してきた','住所・水道・ごみ・保険','🧭'),('family-grow/marriage','結婚した','届出後の名義と住所変更','💍'),('family-grow/childbirth','子どもが生まれた','届出・手当・保険・健診','👶'),('work-life/nhk-pension','退職・転職した','健康保険と年金の切替え','💴'),('parents-care/care-started','介護が必要になった','主治医・家族・相談先','👵'),('end-of-life/bereavement-procedures','家族が亡くなった','急ぐ届出と後日の手続き','🕊️'),('moving-out/moving-away','浜松から転出する','転出・片付け・水道中止','📦')]
+checks=[('start-living/moved-in','引っ越してきた','住所・水道・ごみ・保険','🧭'),('family-grow/marriage','結婚した','届出後の名義と住所変更','💍'),('family-grow/childbirth','子どもが生まれた','届出・手当・保険・健診','👶'),('work-life/nhk-pension','退職・転職した','健康保険と年金の切替え','💴'),('parents-care/care-started','介護が必要になった','主治医・家族・相談先','👵'),('end-of-life/bereavement-procedures','家族が亡くなった','急ぐ届出と後日の手続き','🕊️'),('moving-out/moving-away','浜松から転出する','転出・片付け・水道中止','📦'),('housing/jikka-checklist','実家に帰省した','家の内外と家族の希望を10項目で確認','🏡')]
 accordion=[]
 for c in CAT:
  links=''.join(f'<li><a href="{esc(i["url"].replace(SITE,""))}">{esc(i["label"])}</a></li>' for i in c['items'])
